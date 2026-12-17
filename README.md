@@ -122,4 +122,27 @@ AEGIS Cyber Intelligence demonstrates how data analytics can support cybersecuri
 
 Developed as a personal data analytics portfolio project.
 
-Dashboard/AEGIS_Cyber_Intelligence.xlsx
+## Project Files
+
+Explore the resources developed for this project:
+
+### Dashboard
+
+- [Excel Analytics Workbook](Dashboard/AEGIS_Cyber_Intelligence.xlsx)
+- [Dashboard Preview](Dashboard/Dashboard.png)
+
+### Documentation
+
+- [Detailed Project Report](Documentation/AEGIS_Cyber_Intelligence_Project_Report.docx)
+
+### Datasets
+
+- [Company Dataset](Data/Company.csv)
+- [Cyber Attacks Dataset](Data/Cyber_Attacks.csv)
+- [Industry Lookup Dataset](Data/Industry_Lookup.csv)
+- [Attack Type Lookup Dataset](Data/Attack_Type_Lookup.csv)
+
+### Data Model
+
+- [Power Pivot Relationship Diagram](Images/Relationship_Diagram.png)
+
