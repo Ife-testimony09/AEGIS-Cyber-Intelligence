@@ -121,3 +121,5 @@ AEGIS Cyber Intelligence demonstrates how data analytics can support cybersecuri
 **Project focus**: Cybersecurity Analytics | Data Analysis | Excel | Data Modelling
 
 Developed as a personal data analytics portfolio project.
+
+Dashboard/AEGIS_Cyber_Intelligence.xlsx
