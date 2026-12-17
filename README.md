@@ -144,5 +144,5 @@ Explore the resources developed for this project:
 
 ### Data Model
 
-- [Power Pivot Relationship Diagram](Images/Relationship Diagram.png)
+- [Power Pivot Relationship Diagram](Images/Relationship_Diagram.png)
 
