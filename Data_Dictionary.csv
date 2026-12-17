@@ -1,0 +1,36 @@
+table,column,data_type,description,missing_values
+Company,company_id,Integer,Primary key. Unique numeric ID (1001-1500),No
+Company,company_name,Text,"Synthetic company name; 8 near-duplicate names (different ID, upper-case or trailing space)",No
+Company,industry_id,Integer,Foreign key to Industry_Lookup.industry_id,~2% missing
+Company,country,Text,"Country of HQ; mixed spellings (NG, USA, UK) in ~4% of rows",~2% missing
+Company,city,Text,HQ city,~4% missing
+Company,employee_count,Integer,"Number of employees; skewed, with 3 very large outliers (150k-420k)",~3% missing
+Company,annual_revenue_usd,Number,Annual revenue in USD; scales with company size,~8% missing
+Company,security_budget_usd,Number,Annual cybersecurity spend in USD; higher for High-maturity firms,~12% missing
+Company,security_maturity,Text,Low / Medium / High; ~2% in lower-case,~4% missing
+Company,has_cyber_insurance,Text,Yes / No (~3% recorded as Y / N),No
+Company,founded_year,Integer,Year company was founded (never later than onboarding year),No
+Company,onboarding_date,Date,Date the company became a monitored client (yyyy-mm-dd); 18 onboarded in 2025,No
+Company,last_security_audit_date,Date,Most recent security audit (always after onboarding),~7% missing
+Cyber_Attacks,attack_id,Integer,"Primary key. Unique numeric ID (500001-500500), ordered by attack date",No
+Cyber_Attacks,company_id,Integer,Foreign key to Company.company_id. 10 rows are orphans (IDs 9001-9050 not in Company),No
+Cyber_Attacks,attack_type_id,Integer,Foreign key to Attack_Type_Lookup.attack_type_id,No
+Cyber_Attacks,attack_date,Date,"Date the attack occurred (all in 2025, never before the company's onboarding date)",No
+Cyber_Attacks,attack_type,Text,"Attack name (Phishing, Ransomware, DDoS...). ~4% inconsistent casing",No
+Cyber_Attacks,attack_month,Text,"Month of attack_date; ~3% abbreviated (Oct, Feb)",~2% missing
+Cyber_Attacks,occurrence_count,Integer,Number of attack attempts aggregated in this incident record (min 1); 4 large outliers (8k-25k),No
+Cyber_Attacks,root_cause,Text,"Cause of the attack succeeding or being attempted: Human Error / Social Engineering, Unpatched Software, Weak or Stolen Credentials, Misconfiguration, Third-Party / Supply Chain, Malicious Insider, Zero-Day Vulnerability, Unknown",~4% missing (Unknown is a valid separate category)
+Cyber_Attacks,attack_outcome,Text,Blocked / Partially Successful / Successful; Blocked is more likely for High-maturity companies,No
+Cyber_Attacks,severity,Text,Low / Medium / High / Critical,~2% missing
+Cyber_Attacks,detection_method,Text,"Automated (SIEM/IDS), Internal Staff Report, Third-Party / Customer Report",~3% missing
+Cyber_Attacks,detection_time_hours,Number,Hours from attack to detection; 3 invalid values of -1 to be cleaned,~5% missing
+Cyber_Attacks,resolution_time_hours,Number,Hours from detection to resolution,Missing when status is Ongoing
+Cyber_Attacks,records_exposed,Integer,Number of data records exposed (0 for blocked attacks),~4% missing
+Cyber_Attacks,financial_loss_usd,Number,"Estimated loss in USD (0 for blocked attacks); right-skewed, with 3 extreme outliers",~5% missing
+Cyber_Attacks,incident_status,Text,Resolved / Contained / Ongoing; ~3% in lower-case,No
+Cyber_Attacks,resolution_date,Date,Date the incident was closed,Missing when status is Ongoing
+Industry_Lookup,industry_id,Integer,Primary key (10-120),No
+Industry_Lookup,industry_name,Text,Industry name,No
+Attack_Type_Lookup,attack_type_id,Integer,Primary key (1-12),No
+Attack_Type_Lookup,attack_type,Text,Standard attack type name,No
+Attack_Type_Lookup,attack_category,Text,"Broader grouping (Social Engineering, Malicious Software, Network Attack, Access Attack, Application Attack, Insider Threat, Third-Party Risk)",No

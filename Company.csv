@@ -1,0 +1,501 @@
+company_id,company_name,industry_id,country,city,employee_count,annual_revenue_usd,security_budget_usd,security_maturity,has_cyber_insurance,founded_year,onboarding_date,last_security_audit_date
+1001,Dune Partners Ltd,30,South Africa,Johannesburg,361,89158000.0,343800.0,medium,No,1987,2019-07-26,2020-02-20
+1002,Yara Capital Ltd,20,Canada,Toronto,6681,884377000.0,1183400.0,Low,Yes,1969,2021-12-31,2022-03-29
+1003,Yara Labs PLC,100,Germany,Berlin,13,,500.0,Low,Yes,2009,2018-08-18,2020-02-04
+1004,Gate Services Pty Ltd,100,Ghana,Kumasi,49,3123000.0,13700.0,Medium,Yes,1971,2022-06-28,2022-12-17
+1005,Willow Capital GmbH,40,United Arab Emirates,,777,51149000.0,,Medium,Yes,1999,2022-09-26,2023-04-16
+1006,Harbor Energy LLC,50,Canada,Toronto,124,12728000.0,55000.0,Medium,No,2000,2020-12-10,2022-01-05
+1007,Willow Health Ltd,10,South Africa,Cape Town,702,94845000.0,297100.0,Medium,N,1981,2020-07-26,2022-09-22
+1008,Zephyr Group Ltd,30,Ghana,Kumasi,1841,99500000.0,204400.0,medium,Yes,2001,2021-05-20,
+1009,Quest Labs GmbH,10,Kenya,Nairobi,16,1265000.0,4100.0,Medium,No,2003,2022-05-28,2024-05-28
+1010,Echo Networks LLC,80,United Arab Emirates,Abu Dhabi,44,2333000.0,5300.0,Medium,Yes,2002,2022-07-07,2023-03-16
+1011,Echo Health Ltd,20,United Kingdom,Birmingham,162,10215000.0,70900.0,High,Yes,1996,2019-05-29,2020-03-01
+1012,Ember Global Ltd,20,Nigeria,Lagos,587,68854000.0,140700.0,Medium,Yes,1969,2023-02-12,2024-03-26
+1013,Quest Industries GmbH,,Kenya,Nairobi,72,10838000.0,13300.0,Low,Yes,1989,2020-09-19,2021-05-03
+1014,Unity Logistics Inc,90,Kenya,Nairobi,85,6989000.0,68300.0,High,Yes,1981,2021-06-01,2022-07-31
+1015,Harbor Solutions PLC,100,Ghana,,544,14160000.0,109300.0,High,N,2000,2021-03-30,2023-04-13
+1016,Kora Systems Ltd,110,Egypt,Alexandria,346,12140000.0,21600.0,Low,No,2005,2019-08-04,2020-07-20
+1017,Ember Logistics Pty Ltd,10,United Kingdom,Manchester,1031,54906000.0,259700.0,Medium,No,2021,2023-01-21,2023-12-04
+1018,Tidal Capital PLC,10,Kenya,Mombasa,595,35764000.0,139800.0,Medium,Yes,1973,2024-08-20,2025-12-15
+1019,Apex Energy LLC,30,Germany,,1576,174251000.0,137700.0,Low,No,1994,2019-12-16,2020-05-28
+1020,Kite Holdings Ltd,80,Nigeria,Abuja,745,78807000.0,124600.0,Low,No,1991,2019-01-29,2020-07-12
+1021,Ember Industries GmbH,30,Nigeria,Kano,322,64344000.0,440200.0,High,Yes,2020,2024-10-12,2025-02-12
+1022,Vanta Systems PLC,10,Kenya,Mombasa,25,1659000.0,3000.0,Low,No,2022,2022-07-30,2022-10-25
+1023,Lumen Holdings Pty Ltd,100,Kenya,Nairobi,179,8960000.0,18500.0,Medium,Yes,2021,2022-02-26,2023-11-15
+1024,Willow Networks PLC,40,Nigeria,Port Harcourt,1709,143789000.0,300400.0,Medium,Yes,1982,2022-09-10,2023-10-25
+1025,Ivory Labs Ltd,80,United Kingdom,London,133,7409000.0,31300.0,Medium,Yes,1989,2024-04-19,2024-09-17
+1026,Willow Networks Ltd,20,United States,New York,312,19995000.0,96000.0,Medium,No,1981,2019-01-26,2019-07-14
+1027,Gate Networks Ltd,50,Kenya,Nairobi,1025,95496000.0,54000.0,,No,1973,2023-09-24,2025-03-14
+1028,Atlas Capital Ltd,20,,Manchester,385,12263000.0,100700.0,High,Yes,2000,2020-02-05,2021-10-14
+1029,Quest Capital Ltd,70,Kenya,Mombasa,363,15596000.0,117700.0,High,No,2022,2023-09-08,2025-10-31
+1030,Echo Systems GmbH,30,Germany,Munich,1377,116517000.0,474500.0,Medium,Yes,1972,2024-02-26,2025-05-10
+1031,Bright Logistics GmbH,20,United Arab Emirates,Dubai,159,9077000.0,17600.0,Low,No,1996,2018-06-26,2019-08-31
+1032,Crest Technologies Pty Ltd,100,Nigeria,Lagos,125,8315000.0,24900.0,,Yes,2003,2019-08-16,2021-12-14
+1033,Bright Capital PLC,10,Nigeria,Port Harcourt,1877,105240000.0,389200.0,Medium,No,2002,2024-04-27,2025-12-15
+1034,Baobab Networks GmbH,10,Nigeria,Abuja,2418,222517000.0,2003500.0,high,Yes,1992,2022-11-16,2023-06-16
+1035,Lumen Global Pty Ltd,20,United States,Atlanta,5711,268760000.0,476200.0,Low,No,2004,2018-09-29,2019-03-11
+1036,Meridian Labs GmbH,60,Nigeria,Port Harcourt,224,4952000.0,19200.0,Medium,Yes,1990,2018-08-24,2019-01-15
+1037,Delta Services PLC,20,India,Bengaluru,832,42352000.0,75200.0,Low,Yes,1983,2019-10-20,2021-01-14
+1038,Quest Labs Inc,40,United States,New York,132,5929000.0,,Medium,Yes,1983,2022-05-14,2024-01-05
+1039,Jade Solutions GmbH,80,United Kingdom,Birmingham,36,,17000.0,Medium,No,1987,2021-07-02,2023-12-18
+1040,Jade Industries GmbH,100,Ghana,Accra,174,9077000.0,4900.0,Low,No,2012,2024-04-22,2025-05-21
+1041,Yara Services Ltd,10,Nigeria,Lagos,236,13721000.0,90800.0,High,Y,1988,2018-06-01,
+1042,Sahel Capital GmbH,40,United Arab Emirates,Dubai,64,7752000.0,35600.0,Medium,Yes,1998,2022-05-31,2024-11-04
+1043,Amber Labs PLC,40,Canada,,702,18303000.0,35400.0,Low,N,2010,2020-04-17,2020-08-25
+1044,Delta Energy LLC,40,South Africa,Johannesburg,150,7907000.0,16400.0,Medium,No,1997,2023-05-16,2025-04-22
+1045,Riverbend Holdings Pty Ltd,10,Nigeria,Ibadan,411,21532000.0,20900.0,Low,Yes,1994,2020-06-08,
+1046,Ivory Capital Ltd,70,South Africa,Johannesburg,18,338000.0,800.0,Medium,Yes,2013,2024-04-22,2024-07-21
+1047,YARA LOGISTICS INC,,Nigeria,Ibadan,48,6465000.0,67800.0,High,No,2011,2023-11-06,2025-09-16
+1048,Sahel Capital Pty Ltd,10,Kenya,Mombasa,409,18475000.0,161200.0,High,Yes,1985,2024-03-03,2025-07-29
+1049,Lagoon Holdings Pty Ltd,80,Nigeria,Kano,460,39666000.0,20600.0,Low,Yes,1995,2025-02-03,2025-12-06
+1050,Riverbend Industries Ltd,30,Nigeria,Abuja,74,3273000.0,7900.0,Medium,No,1980,2018-06-27,2020-11-12
+1051,Orion Health Ltd,10,United States,,96,16804000.0,21800.0,Low,No,2010,2024-01-15,2025-12-15
+1052,Falcon Labs Ltd,70,Nigeria,Ibadan,48,1468000.0,,Low,Yes,1994,2024-11-03,2025-12-15
+1053,Kite Partners Ltd,70,United Kingdom,London,28,3900000.0,,Low,Yes,2012,2019-11-24,2020-11-30
+1054,Sahel Systems Pty Ltd,,South Africa,Johannesburg,9,2559000.0,8500.0,,Yes,1998,2020-05-05,2021-07-31
+1055,Zephyr Capital LLC,100,Kenya,Nairobi,18,2832000.0,2100.0,Low,No,2008,2024-09-10,2025-12-15
+1056,Nova Services Pty Ltd,40,Nigeria,Abuja,644,108629000.0,308300.0,Medium,No,1982,2019-07-14,2020-11-29
+1057,Delta Technologies LLC,20,United Kingdom,Birmingham,105,7418000.0,79300.0,High,Yes,2000,2024-12-21,2025-06-03
+1058,Orion Health GmbH,30,Germany,Frankfurt,151,,35900.0,Medium,Yes,1972,2022-05-30,2023-09-20
+1059,Unity Health LLC,10,Egypt,Alexandria,47,,,High,Yes,1976,2019-12-29,2021-03-13
+1060,Onyx Global Pty Ltd,10,Ghana,Kumasi,70,2320000.0,9600.0,Medium,Yes,1979,2020-05-25,2022-10-27
+1061,Crest Services GmbH,,South Africa,Johannesburg,48,3336000.0,11500.0,,Yes,2003,2020-12-26,2021-10-21
+1062,SUMMIT LOGISTICS GMBH,70,Ghana,Kumasi,274,,81200.0,Medium,No,1990,2022-09-07,2024-12-31
+1063,Lagoon Capital LLC,20,Kenya,Nairobi,160,6845000.0,62800.0,High,No,2017,2018-06-30,2020-09-14
+1064,Echo Group Pty Ltd,100,Nigeria,Abuja,111,6575000.0,18400.0,Medium,Yes,1986,2018-09-14,2020-12-18
+1065,Meridian Holdings LLC,20,United Arab Emirates,Dubai,600,31718000.0,137200.0,Medium,No,1992,2024-06-13,2025-12-15
+1066,Onyx Labs Pty Ltd,,Singapore,Singapore,106,19547000.0,93000.0,Medium,Yes,1965,2023-07-05,2024-03-08
+1067,Quest Networks Ltd,10,Nigeria,Kano,,,33700.0,Medium,Yes,2017,2019-09-14,2019-12-05
+1068,Pioneer Group Pty Ltd,50,Ghana,Accra,152,13340000.0,55300.0,,Yes,2005,2020-11-21,2022-05-18
+1069,Zen Systems Ltd,100,Nigeria,Abuja,379,69348000.0,246400.0,Medium,No,2010,2018-05-11,2019-03-27
+1070,Falcon Industries Pty Ltd,20,India,Bengaluru,150,53216000.0,84800.0,Low,No,2008,2020-05-19,2020-10-15
+1071,Ivory Group GmbH,80,UK,London,68,3437000.0,22500.0,,Yes,1973,2024-05-23,
+1072,Lumen Capital GmbH,120,Ghana,Accra,20,947000.0,4100.0,Medium,No,1983,2024-12-13,2025-12-15
+1073,Bright Solutions Inc,20,United States,Chicago,26,9458000.0,34000.0,Medium,Yes,1975,2022-11-22,2023-03-27
+1074,Cedar Systems Ltd,10,Nigeria,Kano,167,11830000.0,51500.0,Medium,No,2003,2023-04-30,2024-01-12
+1075,Jade Services Ltd,70,Nigeria,Ibadan,1654,63200000.0,621000.0,High,Yes,1984,2025-02-23,2025-12-15
+1076,Summit Industries Ltd,20,Ghana,Kumasi,1484,120998000.0,333000.0,Medium,No,1971,2023-04-26,2024-11-20
+1077,Falcon Solutions LLC,70,Nigeria,Port Harcourt,43,1662000.0,1900.0,low,No,1970,2020-07-26,2022-07-19
+1078,Pioneer Labs PLC,40,Ghana,Accra,444,,309400.0,Medium,Yes,1987,2024-11-14,2025-12-15
+1079,Kora Networks Ltd,40,United Arab Emirates,,53,2842000.0,27600.0,High,Yes,2002,2022-12-02,2023-05-17
+1080,Gate Logistics GmbH,20,Nigeria,Ibadan,157,13451000.0,40800.0,Medium,Yes,1985,2023-03-09,2024-01-05
+1081,Falcon Global Inc,40,Canada,Vancouver,79,2978000.0,4300.0,Low,No,1993,2020-11-19,2023-01-10
+1082,Meridian Labs PLC,90,United Kingdom,Manchester,38,3863000.0,2300.0,Low,No,2010,2023-11-05,2024-12-02
+1083,Vanta Technologies GmbH,20,Ghana,Accra,101,5744000.0,43700.0,High,Yes,1988,2024-11-20,2025-03-08
+1084,Nex Solutions Ltd,10,NG,Lagos,11,1102000.0,7400.0,High,Yes,2020,2020-11-06,2022-04-08
+1085,Onyx Logistics LLC,30,United States,Atlanta,147,19049000.0,126700.0,High,Yes,1983,2018-11-02,2020-06-13
+1086,Zen Labs Ltd,10,Canada,Vancouver,162,39125000.0,,Medium,Yes,1991,2023-02-19,
+1087,Lumen Group Ltd,70,United States,Austin,75,10116000.0,44100.0,Medium,No,1982,2020-11-28,2023-03-19
+1088,Vertex Logistics Ltd,30,Nigeria,Kano,782,68974000.0,52800.0,Low,Yes,2009,2018-06-07,2018-10-21
+1089,Meridian Global Ltd,110,,Abu Dhabi,,18445000.0,32900.0,Low,No,2009,2020-06-28,2022-07-26
+1090,Quest Global Inc,50,India,Mumbai,367,57673000.0,97600.0,Low,No,2002,2023-09-18,2024-04-02
+1091,Ember Health GmbH,10,Egypt,Cairo,369,77438000.0,280300.0,Medium,Yes,2002,2018-08-15,2021-01-06
+1092,Quest Global Ltd,40,Singapore,Singapore,725,60796000.0,98000.0,Low,Yes,1975,2020-09-18,2022-11-19
+1093,Summit Partners PLC,90,Nigeria,Ibadan,15,3173000.0,8500.0,Medium,Yes,2015,2025-04-07,
+1094,Nova Holdings Ltd,,South Africa,Johannesburg,426,22629000.0,103500.0,Medium,Yes,2007,2021-06-12,2023-05-07
+1095,Falcon Energy PLC,10,United States,Chicago,716,156702000.0,,Low,Yes,2016,2018-03-23,2019-04-17
+1096,Bright Health LLC,100,Nigeria,Lagos,117,25053000.0,42100.0,Low,No,1980,2025-02-26,2025-11-12
+1097,Jade Labs PLC,20,India,Mumbai,139,9446000.0,58700.0,High,Yes,2021,2021-07-11,2023-11-17
+1098,Quest Technologies PLC,20,South Africa,Durban,15,2910000.0,4200.0,Low,Yes,2001,2020-09-06,2021-03-12
+1099,Fulcrum Health LLC,80,Nigeria,Port Harcourt,248,15012000.0,8500.0,Low,No,1992,2021-07-04,2023-03-01
+1100,Yara Solutions GmbH,40,Nigeria,Port Harcourt,65,5887000.0,17500.0,Medium,Yes,2009,2018-12-09,2020-07-26
+1101,Nova Health Pty Ltd,20,Germany,Frankfurt,563,35155000.0,319500.0,High,Yes,2011,2018-01-19,2019-04-02
+1102,Bright Industries Inc,20,Ghana,Accra,27,2140000.0,7600.0,Medium,No,2018,2019-09-25,2021-02-04
+1103,Granite Health GmbH,10,United States,Austin,345,36888000.0,30400.0,Low,No,2018,2024-07-01,2025-02-21
+1104,Amber Holdings GmbH,120,United Arab Emirates,Dubai,24,2821000.0,3300.0,Low,No,1970,2020-09-21,2022-06-03
+1105,Yara Networks Ltd,70,Singapore,Singapore,164,5146000.0,4800.0,Low,No,1989,2022-05-31,2023-02-12
+1106,Riverbend Logistics LLC,40,Nigeria,Abuja,138,7616000.0,79900.0,High,Yes,2003,2020-08-30,2021-08-28
+1107,Ember Capital Inc,100,United States,New York,98,8865000.0,,High,Yes,1967,2018-09-09,2019-08-22
+1108,Baobab Holdings LLC,30,Germany,Frankfurt,,83033000.0,182500.0,Medium,No,1985,2023-11-15,2024-06-19
+1109,Fulcrum Technologies Pty Ltd,30,United States,San Francisco,469,16001000.0,8500.0,Low,Yes,2001,2019-10-31,2021-10-27
+1110,Quest Logistics Ltd,40,United States,Atlanta,70,5032000.0,17300.0,Medium,No,1977,2020-12-05,2022-12-17
+1111,Cedar Holdings Ltd,,United States,,82,,,High,No,1973,2023-12-28,2024-12-31
+1112,Amber Systems Pty Ltd,50,United States,New York,129,13873000.0,35000.0,Medium,No,1993,2023-07-04,2025-03-15
+1113,Vertex Partners Ltd,100,United Kingdom,Manchester,34,3366000.0,8500.0,Medium,Yes,1974,2019-10-31,2020-03-28
+1114,Vanta Labs Ltd,100,Canada,Vancouver,367045,18364849500.0,62936700.0,Medium,No,2014,2021-09-30,2023-02-01
+1115,Delta Networks GmbH,20,Nigeria,Port Harcourt,765,38716000.0,53600.0,Low,No,2002,2019-07-24,2021-05-08
+1116,Vertex Global LLC,70,India,Delhi,327,28151000.0,61800.0,Medium,No,1993,2023-04-09,2024-07-09
+1117,Falcon Holdings Ltd,10,United States,Chicago,24,1656000.0,13800.0,High,Yes,1990,2022-06-01,2022-11-14
+1118,Nova Capital Pty Ltd,10,Singapore,,632,,148900.0,Medium,Yes,2011,2021-05-03,2022-09-25
+1119,Unity Services Pty Ltd,30,United Kingdom,Manchester,290,54120000.0,130400.0,Medium,Yes,1975,2020-12-06,
+1120,Amber Industries LLC,30,Canada,Toronto,91,3335000.0,13800.0,Medium,No,1994,2025-04-21,2025-12-15
+1121,Harbor Global Ltd,30,United Arab Emirates,Dubai,,999000.0,2600.0,Medium,Yes,1971,2024-08-13,2024-11-18
+1122,Bright Logistics LLC,90,United States,Austin,237,12601000.0,,High,Yes,1978,2020-12-21,2023-02-28
+1123,Harbor Holdings Ltd,10,South Africa,Johannesburg,54,,53800.0,High,Yes,2017,2021-05-10,2022-06-09
+1124,Delta Labs LLC,80,Nigeria,Port Harcourt,132,24996000.0,140800.0,High,Yes,1965,2019-08-18,2019-12-26
+1125,Summit Logistics Ltd,60,United Kingdom,London,709,18084000.0,32200.0,Low,No,2013,2024-08-25,2025-12-15
+1126,Willow Services PLC,40,South Africa,Cape Town,110,4353000.0,17600.0,Medium,Yes,2007,2025-04-09,
+1127,Onyx Services Inc,20,Singapore,Singapore,25,,,Medium,No,2002,2020-08-15,2022-09-10
+1128,Pioneer Labs Ltd,60,Nigeria,Port Harcourt,854,166804000.0,,Medium,Yes,1968,2021-02-04,2021-04-07
+1129,Apex Holdings GmbH,50,Egypt,Alexandria,173,,,High,Yes,1984,2021-09-24,2023-04-19
+1130,Nex Solutions Inc,20,United States,Chicago,199,32870000.0,25700.0,Low,Yes,2021,2021-03-18,2023-08-05
+1131,Atlas Health Pty Ltd,20,Ghana,Accra,122,8345000.0,16000.0,Low,No,1996,2022-10-22,2024-02-22
+1132,Zen Partners GmbH,20,South Africa,Durban,340,24866000.0,,Medium,Yes,2017,2024-08-22,2025-02-10
+1133,Delta Logistics LLC,90,Nigeria,Abuja,183,6261000.0,5500.0,Low,No,1980,2021-07-27,2023-09-01
+1134,Vanta Networks Inc,80,United States,Atlanta,189,13995000.0,35500.0,Medium,Yes,2016,2023-07-12,2023-12-02
+1135,Quest Energy Inc,120,United Kingdom,Manchester,31,3148000.0,7200.0,Medium,Yes,1988,2021-05-20,2022-01-13
+1136,Bright Partners Inc,60,Germany,Berlin,1353,94254000.0,269700.0,Medium,No,1979,2021-01-23,2021-08-01
+1137,Crest Energy Ltd,10,USA,New York,420,52481000.0,,High,Yes,2019,2024-10-07,2025-12-15
+1138,Delta Logistics Pty Ltd,50,United Kingdom,Manchester,356,36024000.0,102900.0,Medium,No,2003,2019-01-10,2019-11-28
+1139,Falcon Energy Ltd,20,Singapore,Singapore,,2454000.0,3900.0,Low,Yes,2017,2021-05-19,2022-07-15
+1140,Orion Energy Ltd,100,Nigeria,Port Harcourt,262,20323000.0,88600.0,Medium,No,1988,2021-10-05,2022-11-20
+1141,Kite Global GmbH,110,Nigeria,Abuja,21,1600000.0,15100.0,High,Yes,2010,2021-04-25,2022-07-16
+1142,Atlas Industries Pty Ltd,100,Nigeria,Ibadan,14,1178000.0,5800.0,Medium,No,2019,2021-01-03,2021-06-02
+1143,Pioneer Partners PLC,40,Ghana,Accra,88,4309000.0,45300.0,High,Yes,2001,2024-11-09,2025-12-15
+1144,Cedar Networks GmbH,110,United States,Austin,774,52385000.0,,Low,No,2008,2018-09-18,2020-08-08
+1145,Willow Solutions GmbH,10,Nigeria,Ibadan,76,12173000.0,53800.0,Medium,Yes,2001,2019-10-27,2021-09-11
+1146,Falcon Technologies Ltd,40,Egypt,Cairo,33,1066000.0,1800.0,Low,No,2003,2021-08-18,2023-04-20
+1147,Ivory Technologies LLC,10,India,Bengaluru,173,10733000.0,28900.0,Medium,Yes,2018,2018-11-17,
+1148,Onyx Capital Inc,110,Nigeria,Abuja,80,5134000.0,53200.0,High,Yes,1996,2025-01-28,2025-05-23
+1149,Gate Partners Inc,30,United Kingdom,,482,37201000.0,119700.0,Medium,No,1968,2023-09-15,2024-06-15
+1150,Fulcrum Energy Ltd,100,,Nairobi,290,22033000.0,,High,Yes,1972,2022-08-31,2023-10-15
+1151,Orion Holdings Ltd,30,United States,Austin,28,530000.0,900.0,Low,Yes,1985,2021-11-17,2022-06-05
+1152,Unity Services Ltd,80,United Arab Emirates,Abu Dhabi,114,19231000.0,66300.0,Medium,Yes,2019,2020-01-17,2021-02-10
+1153,Pioneer Partners Ltd,100,Canada,Toronto,230,20950000.0,31300.0,Low,Yes,2017,2018-02-08,
+1154,Dune Global Inc,120,Kenya,Nairobi,44,4322000.0,,High,Yes,2012,2021-05-20,2022-08-19
+1155,Gate Solutions Inc,90,United States,,918,65269000.0,139900.0,Medium,Yes,2018,2018-08-29,2020-07-27
+1156,Ember Energy Inc,30,Ghana,Kumasi,197,14296000.0,16800.0,Low,No,1989,2018-06-13,
+1157,Sahel Capital PLC,40,United Kingdom,London,281,8784000.0,7800.0,Low,Yes,1985,2024-10-03,2025-06-08
+1158,Granite Group GmbH,120,India,Delhi,48,7558000.0,16400.0,Medium,Yes,1975,2018-08-31,2019-02-01
+1159,Fulcrum Group Pty Ltd,50,United States,New York,69,8163000.0,,Low,Yes,1997,2024-05-22,2025-12-15
+1160,Kite Logistics PLC,90,Nigeria,Abuja,7,1083000.0,3100.0,Medium,N,1967,2023-05-24,2025-03-29
+1161,Unity Logistics Pty Ltd,60,Nigeria,Kano,,42862000.0,222000.0,High,Yes,2002,2022-03-10,2023-10-11
+1162,Fulcrum Capital LLC,50,South Africa,Johannesburg,99,20351000.0,95500.0,Medium,Yes,1978,2021-11-22,2022-06-26
+1163,Quest Group Inc,60,United States,Atlanta,214,30486000.0,58100.0,Low,No,1966,2023-02-23,2024-03-15
+1164,Onyx Solutions Inc,10,India,Delhi,35,2607000.0,4600.0,Low,No,1984,2019-01-16,2021-04-02
+1165,Delta Services GmbH,20,Nigeria,Ibadan,66,4386000.0,4900.0,Low,Yes,1976,2022-02-13,2022-05-04
+1166,Cedar Group GmbH,20,United Arab Emirates,Abu Dhabi,1535,116447000.0,,Medium,No,1970,2019-08-31,2020-02-20
+1167,Apex Systems PLC,10,Nigeria,Lagos,97,4584000.0,11900.0,Medium,Yes,1978,2019-04-02,2021-07-14
+1168,Granite Systems Ltd,80,Ghana,Kumasi,708,164341000.0,89900.0,Low,N,1994,2025-01-28,2025-08-29
+1169,Ivory Health GmbH,60,United States,Atlanta,210,8194000.0,,High,Yes,2008,2024-08-26,2025-02-02
+1170,Delta Systems Inc,20,United States,New York,44,,5700.0,Medium,Yes,1999,2019-08-28,2020-03-31
+1171,Onyx Services Ltd,80,Ghana,Accra,48,2358000.0,,High,Yes,1997,2020-10-05,2021-05-03
+1172,Kite Systems Ltd,90,India,Mumbai,178,7270000.0,72100.0,High,Yes,1973,2019-09-10,2021-04-07
+1173,Orion Systems Pty Ltd,30,Kenya,Nairobi,1183,204233000.0,545200.0,Medium,Yes,2005,2024-09-03,2025-12-15
+1174,Zephyr Holdings Inc,80,Canada,Toronto,993,83980000.0,416300.0,Medium,Yes,1965,2020-02-23,2021-09-29
+1175,Yara Systems Ltd,10,United States,Chicago,101,14179000.0,107400.0,High,Yes,2007,2023-01-09,
+1176,Meridian Energy GmbH,20,Nigeria,Abuja,345,60483000.0,178800.0,Medium,Yes,2010,2020-06-18,2022-08-27
+1177,Ember Global Inc,40,United States,San Francisco,515,76494000.0,60600.0,Low,Yes,2012,2024-04-10,2024-06-24
+1178,Gate Capital Ltd,30,Ghana,Kumasi,362,39385000.0,178400.0,Medium,No,1979,2021-02-16,2022-01-16
+1179,Sahel Technologies Inc,60,United Arab Emirates,Abu Dhabi,52,,16300.0,Medium,Yes,2003,2020-10-30,2022-07-30
+1180,Unity Solutions PLC,100,United States,Atlanta,705,162517000.0,153900.0,Low,No,1997,2018-06-03,2020-02-10
+1181,Onyx Holdings Pty Ltd,40,Nigeria,Port Harcourt,17,,,Low,Yes,1994,2018-07-14,2018-10-06
+1182,Unity Technologies GmbH,20,Nigeria,Kano,116,9441000.0,27400.0,Medium,Yes,1986,2018-12-22,2019-07-27
+1183,Kora Services Pty Ltd,30,India,Mumbai,8,461000.0,800.0,Low,Yes,1983,2022-05-04,2022-11-19
+1184,Falcon Networks PLC,30,United Kingdom,London,15,962000.0,5200.0,High,Yes,2018,2024-01-29,2025-07-30
+1185,Amber Logistics Pty Ltd,90,United Arab Emirates,Dubai,130,21200000.0,127800.0,High,Yes,1996,2024-11-06,2025-12-02
+1186,Jade Services Inc,90,Nigeria,Port Harcourt,10,1074000.0,700.0,Low,No,1983,2019-09-05,2021-09-20
+1187,Zen Services Ltd,70,United States,New York,95,12182000.0,,Medium,Yes,1992,2020-03-05,2021-08-28
+1188,Onyx Technologies Ltd,30,India,Mumbai,1010,138683000.0,308200.0,Medium,Yes,1997,2021-08-04,2022-03-03
+1189,Dune Energy Ltd,30,Nigeria,Abuja,75,3630000.0,10000.0,Medium,Yes,2007,2024-10-01,2025-05-15
+1190,Granite Logistics Ltd,100,Kenya,Mombasa,204,21207000.0,150000.0,High,Yes,2006,2024-02-03,2025-12-15
+1191,Lagoon Holdings Ltd,60,Canada,Vancouver,79,1927000.0,15200.0,High,Yes,2018,2018-07-25,2019-12-25
+1192,Nex Industries LLC,80,United States,San Francisco,317,28739000.0,16100.0,Low,No,1967,2019-05-12,2021-04-19
+1193,Falcon Networks Ltd,20,India,Bengaluru,381,25501000.0,117000.0,Medium,Yes,2018,2018-04-27,2019-09-02
+1194,Riverbend Partners Inc,120,Nigeria,Abuja,190,,63300.0,Medium,Yes,2020,2022-11-23,2024-06-29
+1195,Bright Solutions Ltd,50,Nigeria,Port Harcourt,221,19960000.0,77000.0,Medium,Yes,2012,2019-08-08,2021-03-13
+1196,Crest Services Ltd,90,Ghana,Kumasi,59,2638000.0,,Medium,No,2020,2024-10-04,2025-12-15
+1197,Baobab Networks Ltd,10,South Africa,Johannesburg,61,6350000.0,20900.0,Medium,Yes,2021,2021-09-16,2023-12-11
+1198,Lumen Solutions GmbH,10,Ghana,Accra,81,3405000.0,15900.0,Medium,Yes,1986,2024-06-16,2024-08-27
+1199,Zen Partners LLC,40,South Africa,Johannesburg,1883,,256500.0,Medium,Yes,2009,2021-10-01,2023-04-10
+1200,Unity Energy GmbH,30,United Arab Emirates,Dubai,35,1919000.0,3000.0,Low,Yes,1978,2020-03-12,2022-04-20
+1201,Nova Labs Ltd,80,Nigeria,Port Harcourt,94,21298000.0,131800.0,High,Yes,1996,2024-08-24,2025-05-23
+1202,Summit Solutions Ltd,90,United Kingdom,Birmingham,171,30853000.0,,Medium,No,1997,2025-06-02,2025-12-15
+1203,Zen Global Inc,30,United Arab Emirates,Dubai,30,1623000.0,7500.0,Medium,No,1988,2020-05-19,2021-04-29
+1204,Kite Technologies Pty Ltd,40,United States,New York,142,13084000.0,32700.0,Medium,No,2005,2019-09-20,2020-04-12
+1205,Ember Networks Pty Ltd,40,United Kingdom,Manchester,330,10814000.0,42300.0,Medium,No,1974,2022-01-15,2022-12-25
+1206,Summit Capital Ltd,80,United States,Austin,250,10696000.0,26900.0,Medium,Yes,1966,2020-12-07,2022-11-26
+1207,Atlas Technologies PLC,20,Canada,Toronto,8,288000.0,400.0,Low,No,2005,2018-04-09,2019-07-31
+1208,Crest Solutions Inc,50,Nigeria,Kano,72,7036000.0,,Medium,Y,1992,2020-11-27,2022-10-29
+1209,Orion Labs GmbH,20,South Africa,Durban,126,11730000.0,8700.0,Low,No,1967,2023-06-25,2024-01-26
+1210,Willow Technologies Pty Ltd ,30,,Manchester,75,8741000.0,40700.0,Medium,Yes,1987,2022-12-21,2024-02-20
+1211,Meridian Technologies GmbH,100,Nigeria,Abuja,294,22639000.0,,Medium,Yes,1980,2024-07-30,2025-12-15
+1212,Delta Technologies GmbH,40,Nigeria,Kano,199,47538000.0,190300.0,Medium,No,2001,2020-06-02,2021-07-21
+1213,Gate Services LLC,10,Nigeria,Abuja,241,,275200.0,,Yes,2003,2024-01-02,2025-11-02
+1214,Onyx Systems Pty Ltd,30,United States,Chicago,48,4717000.0,,Low,Yes,2017,2023-06-01,2023-12-10
+1215,Jade Industries Pty Ltd,110,United States,New York,24,4158000.0,8500.0,Medium,Yes,1996,2023-02-18,2024-06-24
+1216,Ivory Holdings Ltd,30,United States,Austin,289,50483000.0,186000.0,Medium,No,1984,2020-07-11,2020-11-02
+1217,Granite Services GmbH,40,,San Francisco,392,19579000.0,89500.0,Medium,No,2014,2019-01-10,2020-06-04
+1218,Sahel Services Ltd,10,Nigeria,Kano,,8298000.0,24200.0,Medium,Yes,1988,2021-05-06,2023-10-08
+1219,Delta Partners Inc,60,Nigeria,Lagos,71,2577000.0,2000.0,Low,No,1998,2023-08-10,2025-04-01
+1220,Willow Capital Ltd,100,Kenya,Nairobi,443,16683000.0,174000.0,High,Yes,1986,2023-12-18,2025-06-19
+1221,Onyx Holdings Inc,20,South Africa,Durban,182,10249000.0,84900.0,High,Yes,1981,2018-04-13,2019-05-13
+1222,Vertex Labs Inc,100,South Africa,Cape Town,93,13199000.0,23900.0,low,Yes,1976,2022-08-07,2022-12-07
+1223,Harbor Health Inc,80,South Africa,Johannesburg,19,1505000.0,,High,Yes,1987,2022-10-18,2024-07-29
+1224,Gate Networks PLC,60,United Kingdom,London,100,7865000.0,,Low,No,2001,2020-01-26,2022-04-24
+1225,Zephyr Health Ltd,10,Nigeria,Kano,155,14950000.0,123200.0,High,Yes,2016,2018-11-13,2019-04-20
+1226,Apex Solutions Inc,,Egypt,Alexandria,116,6517000.0,12800.0,Low,Yes,1982,2021-09-10,2022-03-25
+1227,Fulcrum Labs Ltd,10,India,Mumbai,,16713000.0,43700.0,Medium,No,1970,2023-11-08,2024-01-18
+1228,Tidal Energy GmbH,100,Ghana,Accra,711,37056000.0,,High,Yes,2007,2024-06-03,2024-10-23
+1229,Yara Holdings Ltd,120,United Kingdom,Birmingham,351,14090000.0,131100.0,High,Yes,1971,2024-03-06,2025-12-15
+1230,Zen Technologies LLC,120,Nigeria,Kano,43,,10900.0,Medium,Yes,2011,2024-03-28,2024-12-25
+1231,Bright Logistics Pty Ltd,90,Egypt,Cairo,296,14603000.0,109200.0,High,Yes,1987,2021-07-10,2023-06-13
+1232,Zephyr Technologies Inc,80,Nigeria,Lagos,133,11058000.0,121100.0,High,Yes,1976,2022-01-20,2023-12-30
+1233,Orion Systems Ltd,100,United Kingdom,Birmingham,95,3428000.0,7700.0,Medium,Yes,1995,2018-10-16,2021-03-13
+1234,Echo Technologies GmbH,10,United States,Austin,78,2991000.0,4300.0,Low,No,1996,2019-08-19,2021-10-08
+1235,Quest Systems PLC,30,NG,Port Harcourt,312,28743000.0,267600.0,High,Yes,1985,2023-07-03,2024-05-07
+1236,Unity Industries Ltd ,10,United Kingdom,Manchester,2048,172294000.0,593600.0,,Yes,1986,2023-01-23,2024-04-14
+1237,Granite Group Ltd,30,South Africa,Durban,55,4511000.0,9000.0,Low,No,2013,2024-07-29,2025-07-16
+1238,Granite Logistics Pty Ltd,30,South Africa,Cape Town,587,31365000.0,29100.0,Low,No,2001,2022-03-01,2024-02-23
+1239,Crest Capital Ltd,10,United States,Atlanta,674,62725000.0,274700.0,Medium,Yes,2015,2019-12-01,2020-06-07
+1240,Unity Partners GmbH,70,UK,Manchester,308,15743000.0,66700.0,Medium,No,2003,2021-01-12,2021-09-26
+1241,Falcon Health Ltd,40,United Kingdom,London,131,17801000.0,191200.0,High,Yes,1994,2020-11-27,2021-10-02
+1242,Kora Global Ltd,70,Nigeria,Ibadan,73,,20200.0,Low,No,2008,2022-03-09,2023-10-07
+1243,Tidal Networks Ltd,10,Nigeria,Kano,323975,30726787500.0,101991900.0,Medium,Yes,2014,2018-07-07,2020-03-31
+1244,Bright Global Pty Ltd,10,Kenya,Nairobi,122,8918000.0,16300.0,Low,No,1971,2023-06-02,2025-10-06
+1245,Lagoon Technologies Pty Ltd,110,India,Mumbai,41,2592000.0,8800.0,Medium,Yes,2012,2020-06-07,
+1246,Baobab Solutions Pty Ltd,40,South Africa,Cape Town,32,3959000.0,17600.0,Medium,Yes,1966,2019-09-14,2019-11-27
+1247,Vertex Labs Ltd,100,Nigeria,Abuja,384,14427000.0,18400.0,Low,No,1983,2024-06-05,2025-12-15
+1248,Willow Solutions Inc,100,NG,Abuja,45,5674000.0,20800.0,Medium,No,1971,2024-03-18,2025-09-08
+1249,Ivory Industries LLC,90,Nigeria,Port Harcourt,,4548000.0,30600.0,High,Yes,1995,2019-10-01,2019-12-11
+1250,Vanta Labs PLC,80,Germany,Berlin,690,30899000.0,65300.0,Medium,No,1984,2019-08-22,2021-10-20
+1251,Kite Logistics Pty Ltd,60,United States,San Francisco,197,7857000.0,,Medium,N,1983,2018-07-05,2020-08-06
+1252,Gate Solutions Ltd,40,India,Delhi,261,30536000.0,87500.0,Medium,Yes,1995,2022-05-19,2024-03-23
+1253,Orion Services Inc,90,Singapore,Singapore,1016,47559000.0,111200.0,Medium,No,1974,2023-02-06,2023-10-23
+1254,Fulcrum Capital Ltd,100,United Arab Emirates,,8,960000.0,4300.0,Medium,No,2016,2021-09-15,2023-07-16
+1255,Tidal Industries Ltd,60,,Birmingham,174,16186000.0,16200.0,Low,No,2008,2020-12-19,2021-05-19
+1256,Summit Logistics GmbH,70,Ghana,Kumasi,274,20242000.0,81200.0,,No,1990,2022-09-07,2024-12-31
+1257,Granite Services Pty Ltd,10,Nigeria,Port Harcourt,,243394000.0,999900.0,Medium,Yes,1989,2020-08-01,2022-12-28
+1258,Summit Services Ltd,30,Ghana,Accra,146,12895000.0,16300.0,Low,No,2011,2023-03-30,2024-10-18
+1259,Dune Energy GmbH,40,India,Delhi,217,7375000.0,,High,Yes,2015,2024-06-14,2025-12-15
+1260,Atlas Logistics PLC,120,United Arab Emirates,Abu Dhabi,67,6571000.0,26000.0,Medium,Yes,1998,2018-12-24,2020-05-27
+1261,Unity Industries Ltd,10,United Kingdom,Manchester,2048,172294000.0,,Medium,Yes,1986,2023-01-23,2024-04-14
+1262,Cedar Health PLC,70,United Arab Emirates,Dubai,598,31938000.0,141400.0,Medium,No,2020,2021-10-16,2024-03-30
+1263,Lagoon Global Ltd,110,Nigeria,Kano,28,,,Medium,Yes,1972,2024-05-05,2025-12-15
+1264,Riverbend Holdings Ltd,10,Germany,Berlin,71,12382000.0,22900.0,Low,No,1975,2020-02-15,2021-01-18
+1265,Nova Industries Ltd,60,Nigeria,Lagos,1157,159513000.0,930000.0,high,Yes,1972,2022-11-21,2024-01-23
+1266,Ivory Capital Inc,10,Kenya,Mombasa,492,25902000.0,,Medium,Yes,1990,2024-07-07,
+1267,Ivory Technologies GmbH,70,South Africa,Cape Town,34,2051000.0,16500.0,High,No,1968,2019-07-29,2020-07-08
+1268,Granite Capital Inc,10,Nigeria,Port Harcourt,99,,42100.0,Medium,No,1970,2023-11-27,2025-04-29
+1269,Zephyr Global Inc,30,Kenya,Mombasa,137,10158000.0,107600.0,High,Yes,1996,2024-07-30,2025-12-15
+1270,Ember Holdings LLC,10,United States,New York,117,5037000.0,14600.0,Medium,No,2002,2021-06-17,2023-10-19
+1271,Tidal Logistics GmbH,100,Nigeria,Port Harcourt,33,1207000.0,5700.0,Medium,Yes,1968,2020-07-13,2022-03-27
+1272,Tidal Industries LLC,100,United States,Atlanta,58,6275000.0,11300.0,Low,Yes,1970,2019-02-23,2021-06-16
+1273,Nex Partners Ltd,100,United Kingdom,London,123,8698000.0,28000.0,Medium,Yes,1974,2021-03-16,
+1274,Lumen Industries GmbH,40,United States,Atlanta,213,10383000.0,69500.0,High,Yes,1967,2023-10-28,2024-10-09
+1275,Delta Group Ltd,120,Egypt,Alexandria,1361,148586000.0,174900.0,Low,No,2004,2018-07-02,
+1276,Pioneer Health Pty Ltd,80,United States,New York,122,17396000.0,25300.0,Low,No,2019,2019-02-07,2021-05-18
+1277,Willow Group PLC,10,Nigeria,Lagos,262,20222000.0,18000.0,Low,Yes,1974,2021-12-29,2022-05-14
+1278,Riverbend Labs Pty Ltd,10,Nigeria,Port Harcourt,550,20861000.0,28400.0,Low,Yes,2020,2020-01-15,2020-04-21
+1279,Pioneer Health Inc,20,United States,Atlanta,460,58934000.0,58000.0,Low,No,2011,2018-01-08,2019-12-04
+1280,Lumen Technologies Inc,20,United States,New York,,29038000.0,76700.0,Medium,No,1978,2025-03-23,2025-12-15
+1281,Nex Holdings Ltd,80,Kenya,Nairobi,258,23148000.0,,Medium,Yes,1972,2019-09-18,2020-09-13
+1282,Echo Global LLC,10,Nigeria,Abuja,82,8384000.0,9400.0,Low,No,2006,2024-09-25,
+1283,Vanta Industries Ltd,90,Canada,Toronto,28,2020000.0,4000.0,Low,No,2005,2022-09-10,2023-07-02
+1284,Sahel Systems Ltd,40,South Africa,Cape Town,289,68149000.0,310500.0,Medium,No,1967,2021-03-03,2021-08-10
+1285,Dune Health Pty Ltd,40,Kenya,Mombasa,696,36315000.0,84900.0,Medium,Yes,1995,2024-02-29,2025-08-02
+1286,LAGOON GLOBAL LTD,110,Nigeria,Kano,28,,7000.0,Medium,Yes,1972,2024-05-05,2025-12-15
+1287,Riverbend Technologies LLC,60,United States,Atlanta,28,1582000.0,,Medium,Yes,1981,2021-12-18,2023-12-16
+1288,Gate Group Ltd,40,Kenya,Nairobi,59,2908000.0,1600.0,Low,No,2001,2023-02-20,2023-10-07
+1289,Zen Capital PLC,100,United Kingdom,Birmingham,20,1092000.0,4900.0,Medium,Yes,1969,2023-03-22,2023-05-29
+1290,Amber Solutions Inc,100,United States,Austin,379,25286000.0,60500.0,Medium,No,1965,2023-08-22,2024-06-19
+1291,Lagoon Services GmbH ,20,India,Bengaluru,279205,43696195500.0,,Low,No,1985,2023-06-17,2023-10-19
+1292,Lumen Solutions Ltd,10,Singapore,Singapore,,,1117100.0,High,No,2015,2021-07-17,2022-12-02
+1293,Ember Labs Pty Ltd,20,Kenya,Nairobi,602,21913000.0,54600.0,Medium,Yes,2017,2019-02-18,2020-08-23
+1294,Amber Industries Ltd,10,Nigeria,Abuja,679,27887000.0,155600.0,High,Yes,1996,2020-12-11,2021-09-21
+1295,Yara Capital Inc,30,Nigeria,Kano,99,14734000.0,27400.0,Low,No,1988,2021-12-18,2022-05-12
+1296,Jade Health Ltd,40,United States,Chicago,54,6199000.0,57600.0,High,Yes,1979,2021-02-16,2022-06-25
+1297,Gate Solutions PLC,30,Nigeria,Kano,286,16832000.0,,Medium,Yes,1976,2020-08-25,2020-11-15
+1298,Orion Technologies LLC,90,United Kingdom,London,24,1181000.0,6300.0,High,Yes,2017,2024-09-20,2025-12-15
+1299,Crest Networks Inc,10,NG,Port Harcourt,113,,15600.0,High,Yes,1981,2024-11-16,2025-03-27
+1300,Echo Systems PLC,10,Kenya,Mombasa,32,5402000.0,9700.0,Low,No,1967,2020-03-05,2021-07-01
+1301,Lumen Technologies PLC,80,United Arab Emirates,Dubai,160,13574000.0,111200.0,High,Yes,2002,2022-06-29,2022-10-20
+1302,Vanta Services GmbH,50,Nigeria,Kano,77,6905000.0,53500.0,High,Yes,1986,2019-02-15,2021-04-14
+1303,Meridian Health Ltd,10,United Kingdom,Birmingham,131,14787000.0,60600.0,Medium,Yes,2007,2019-07-11,2021-01-07
+1304,Nex Systems GmbH,40,India,Delhi,31,4283000.0,18600.0,Medium,Yes,1990,2024-08-05,2025-11-20
+1305,Granite Holdings Ltd,20,United States,Atlanta,5,160000.0,200.0,Low,Yes,2009,2018-10-07,2020-03-17
+1306,Harbor Labs GmbH,90,Kenya,,589,41841000.0,88000.0,Medium,No,1998,2020-05-22,2021-03-11
+1307,Fulcrum Systems Ltd,90,Canada,Vancouver,56,1629000.0,,High,Yes,2013,2020-11-15,2022-02-07
+1308,Riverbend Solutions LLC,70,India,Delhi,276,20124000.0,76800.0,Medium,No,2009,2023-10-27,
+1309,Pioneer Services Ltd,60,United States,San Francisco,32,1216000.0,11900.0,High,Yes,1970,2022-07-09,
+1310,GRANITE HEALTH LTD,10,United States,Austin,134,16044000.0,,Medium,Yes,1989,2020-03-14,2020-10-18
+1311,Atlas Capital PLC,70,Canada,Vancouver,134,16219000.0,26800.0,Low,No,1996,2024-12-23,2025-10-14
+1312,Vanta Industries Pty Ltd,40,United States,Chicago,1179,133404000.0,450200.0,Medium,Yes,1980,2023-02-24,2025-06-14
+1313,Echo Services Ltd,60,United Kingdom,Birmingham,8,1091000.0,2100.0,Low,Yes,1965,2023-06-02,2025-05-12
+1314,Ember Labs Inc,30,Nigeria,Kano,940,,162500.0,Low,No,2018,2018-03-20,2020-04-11
+1315,Tidal Networks Inc,20,Nigeria,Ibadan,71,5568000.0,59000.0,High,Yes,2003,2022-11-28,2023-08-06
+1316,Fulcrum Global Pty Ltd,60,Canada,Vancouver,205,26754000.0,111400.0,Medium,No,1991,2021-09-04,2022-01-10
+1317,Zen Partners PLC,10,Nigeria,Kano,101,23034000.0,106200.0,Medium,Yes,2012,2019-11-18,2021-05-19
+1318,Kora Energy Ltd,60,Canada,Toronto,75,4678000.0,20800.0,Medium,No,1997,2023-07-18,2025-11-30
+1319,Dune Technologies Inc,70,United States,New York,197,55587000.0,,high,Yes,2018,2018-10-25,2020-12-10
+1320,Zen Solutions Pty Ltd,100,United States,Atlanta,57,6406000.0,13100.0,Medium,No,2003,2019-03-07,2020-03-22
+1321,Ember Industries Inc,90,Ghana,Accra,48,6320000.0,6500.0,Low,No,1969,2023-07-05,2024-06-02
+1322,Zen Partners Ltd,10,United Arab Emirates,Dubai,381,17831000.0,85000.0,Medium,No,1976,2021-01-26,2023-03-05
+1323,Dune Group Ltd,30,Nigeria,Ibadan,970,103476000.0,893600.0,High,Yes,2007,2022-08-02,2022-11-10
+1324,Yara Technologies Ltd,20,United Kingdom,Birmingham,25,2521000.0,8200.0,Medium,No,2017,2020-09-30,2021-05-09
+1325,Unity Holdings Pty Ltd,10,United Kingdom,Manchester,215,11016000.0,31800.0,Medium,Yes,2021,2022-04-13,2023-12-14
+1326,Amber Group GmbH,90,Nigeria,Lagos,1618,432151000.0,1280300.0,Medium,Yes,1981,2022-11-15,2024-06-18
+1327,Kite Energy Inc,120,Kenya,Mombasa,67,4444000.0,14200.0,Medium,No,1979,2019-10-22,2020-05-01
+1328,Zen Industries Ltd,100,United Kingdom,Manchester,314,9882000.0,19500.0,Low,Yes,1999,2022-09-22,2023-04-06
+1329,Baobab Global Ltd,20,South Africa,Cape Town,194,19544000.0,40900.0,Medium,No,1990,2024-02-22,2025-06-13
+1330,Granite Networks GmbH,50,Nigeria,Lagos,2240,231460000.0,,Medium,Yes,2018,2021-09-28,
+1331,Bright Group Ltd,40,Ghana,Kumasi,14,,4900.0,Medium,Yes,2018,2018-03-12,2020-03-25
+1332,Dune Labs Ltd,100,South Africa,Cape Town,381,59615000.0,224700.0,Medium,Yes,2016,2023-01-25,2024-04-28
+1333,Delta Solutions LLC,10,United States,San Francisco,64,4735000.0,2600.0,Low,No,2014,2022-06-01,
+1334,Kite Capital LLC,60,Canada,Vancouver,83,5570000.0,,High,Yes,1969,2024-02-14,2025-01-18
+1335,Ivory Solutions PLC,40,Egypt,Cairo,757,,250600.0,,No,1983,2018-08-19,2020-07-08
+1336,Jade Industries Ltd,30,Kenya,Mombasa,884,67113000.0,100800.0,Low,Yes,2018,2018-10-11,2020-07-29
+1337,Dune Industries PLC,100,Kenya,Nairobi,37,2114000.0,10500.0,,No,2016,2022-05-13,2023-01-22
+1338,Riverbend Networks PLC,120,South Africa,Cape Town,606,62188000.0,478000.0,High,Yes,1973,2019-08-26,2021-01-09
+1339,Delta Health Ltd,10,Ghana,Kumasi,319,45330000.0,96800.0,Medium,No,1988,2024-12-02,2025-12-15
+1340,Ember Industries Ltd,40,Singapore,Singapore,290,28852000.0,,Low,Y,2011,2025-02-22,2025-12-15
+1341,Vertex Logistics PLC,10,Egypt,Alexandria,74,9729000.0,37200.0,Medium,No,1988,2024-01-05,2025-01-15
+1342,Dune Partners LLC,90,Kenya,Nairobi,48,2592000.0,25100.0,High,Yes,1969,2025-03-23,2025-12-15
+1343,Amber Capital Inc,70,Nigeria,Lagos,46,6885000.0,8100.0,Low,Yes,2003,2024-08-09,2025-02-19
+1344,Pioneer Networks LLC,40,Nigeria,Kano,1386,128344000.0,1409000.0,High,Yes,1965,2025-04-21,2025-06-27
+1345,Riverbend Health Ltd,60,United States,Austin,46,1656000.0,7900.0,Medium,No,1976,2018-03-28,2020-07-02
+1346,Delta Solutions PLC,40,United States,Chicago,19,2210000.0,2900.0,,No,2003,2018-11-20,2020-07-24
+1347,Meridian Systems Ltd,40,Egypt,Alexandria,10,1479000.0,6600.0,,No,1977,2024-09-05,2025-12-15
+1348,Pioneer Capital Ltd,60,United States,New York,187,10185000.0,20600.0,Medium,No,2019,2019-09-01,2020-02-01
+1349,Ember Partners Pty Ltd,10,Germany,Frankfurt,72,13768000.0,122800.0,High,Yes,2022,2022-01-23,2024-02-04
+1350,Delta Networks PLC,60,Nigeria,Abuja,505,28247000.0,235700.0,High,Yes,1966,2021-09-16,2022-09-11
+1351,Lumen Networks Pty Ltd,40,Nigeria,Abuja,366,12126000.0,55700.0,,N,1966,2023-04-23,2025-09-28
+1352,Zen Logistics Ltd,90,United States,New York,212,16407000.0,24900.0,Low,Yes,2021,2021-10-03,2023-09-12
+1353,Gate Systems Pty Ltd,10,United Arab Emirates,Abu Dhabi,48,1592000.0,13300.0,High,Yes,2009,2018-01-26,2018-07-14
+1354,Atlas Group LLC,40,Kenya,Mombasa,118,8850000.0,21200.0,Medium,Yes,1997,2022-02-03,2024-01-26
+1355,Vertex Solutions Pty Ltd,80,Germany,Berlin,9,653000.0,1000.0,Low,No,1975,2024-08-20,
+1356,Gate Services Ltd,10,United Kingdom,Manchester,3450,135297000.0,467100.0,Medium,No,2013,2023-01-29,2023-10-26
+1357,Falcon Services Ltd,80,Nigeria,Port Harcourt,536,,255700.0,Medium,Yes,2019,2019-05-14,2020-02-04
+1358,Pioneer Solutions LLC,30,Ghana,Accra,320,5816000.0,23900.0,Medium,No,2019,2019-06-05,2021-11-02
+1359,Echo Holdings Ltd,90,South Africa,Cape Town,5,,3000.0,High,Yes,2010,2020-04-28,
+1360,Vanta Labs Pty Ltd,110,United Kingdom,London,437,92351000.0,98700.0,Low,No,2009,2019-04-25,
+1361,Crest Solutions GmbH,60,Nigeria,Kano,1789,63475000.0,181500.0,Medium,Yes,2002,2023-02-16,2024-02-13
+1362,Summit Technologies Pty Ltd,100,Egypt,Alexandria,139,23129000.0,90900.0,Medium,No,2009,2022-12-12,2024-08-22
+1363,Cedar Networks LLC,120,South Africa,Cape Town,75,3732000.0,9600.0,Medium,Y,1975,2019-11-30,2021-11-12
+1364,Nova Networks Inc,20,United States,,165,14321000.0,58200.0,,Yes,1969,2024-08-04,2025-07-30
+1365,Sahel Industries Ltd,40,United States,Chicago,91,9602000.0,29600.0,Medium,No,2002,2019-05-11,2019-07-30
+1366,Jade Holdings Pty Ltd,80,South Africa,Durban,70,6270000.0,47300.0,,Yes,1982,2019-11-03,2022-04-11
+1367,Zen Technologies Ltd,40,Nigeria,Abuja,181,10457000.0,33100.0,Medium,No,2000,2021-12-04,2023-09-13
+1368,Kite Services LLC,60,Ghana,Kumasi,64,4852000.0,35200.0,High,Yes,1980,2018-10-02,2019-06-26
+1369,Vanta Energy PLC,100,South Africa,Durban,166,7733000.0,29400.0,Medium,Yes,1980,2024-08-14,2025-12-15
+1370,Meridian Technologies Pty Ltd,110,United Kingdom,Manchester,16,,,Medium,Yes,1981,2021-08-10,2023-08-16
+1371,Amber Holdings PLC,60,Nigeria,Ibadan,71,2560000.0,8500.0,Medium,Yes,1974,2020-12-18,2021-04-21
+1372,Kite Solutions Ltd,60,Kenya,Nairobi,80,5856000.0,63300.0,High,Yes,1989,2020-07-14,2021-11-24
+1373,Onyx Holdings LLC,50,Ghana,,19,,9300.0,Medium,No,2010,2025-04-27,2025-12-15
+1374,Amber Industries PLC,90,United States,Austin,2107,114658000.0,908100.0,High,Yes,1981,2020-12-26,
+1375,Kora Capital Ltd,40,Nigeria,Ibadan,49,5371000.0,19500.0,Medium,No,1970,2024-04-10,2025-12-15
+1376,Vanta Health GmbH,30,United States,New York,338,47985000.0,203700.0,Medium,No,1983,2022-02-06,
+1377,Meridian Labs LLC,10,South Africa,Durban,912,81424000.0,363800.0,Medium,Yes,1978,2021-09-12,2021-11-15
+1378,Summit Group Ltd,30,Germany,Berlin,174,14069000.0,9300.0,Low,Yes,1979,2019-10-26,
+1379,Lumen Labs Ltd,20,Kenya,Nairobi,14,827000.0,800.0,Low,No,2005,2024-05-22,2024-09-09
+1380,Quest Partners PLC,120,United Arab Emirates,Abu Dhabi,192,7091000.0,9900.0,Low,No,2018,2024-09-09,2025-08-21
+1381,Orion Networks Ltd,40,Singapore,Singapore,415,59062000.0,258000.0,Medium,No,1987,2023-02-28,2024-08-11
+1382,Baobab Group Ltd,110,Ghana,Kumasi,3247,205447000.0,,Medium,Yes,2014,2021-11-12,2022-10-21
+1383,Fulcrum Industries Pty Ltd,30,Nigeria,Abuja,25,1506000.0,5100.0,Medium,No,2009,2023-07-17,2025-10-10
+1384,Tidal Services PLC,90,Nigeria,Abuja,91,6957000.0,34600.0,Medium,No,2011,2024-11-19,2025-01-18
+1385,Meridian Industries GmbH,80,Kenya,Mombasa,,698000.0,3200.0,Medium,Yes,1993,2024-09-02,2025-10-09
+1386,Zen Systems Pty Ltd,60,Nigeria,Port Harcourt,502,89498000.0,757800.0,High,Y,1987,2018-01-24,2020-07-05
+1387,Summit Partners Ltd,40,Nigeria,Abuja,233,10339000.0,14700.0,Low,Yes,1974,2020-05-22,2022-11-01
+1388,Zen Services Inc,40,,Abuja,31,4501000.0,3900.0,Low,No,2009,2023-10-09,
+1389,Fulcrum Networks Inc,60,United Kingdom,London,60,4150000.0,6200.0,Low,No,2000,2022-05-30,2023-06-08
+1390,Yara Networks GmbH,80,United Kingdom,Birmingham,85,19681000.0,159400.0,High,Yes,1973,2020-06-13,2020-10-11
+1391,Ivory Logistics Ltd,30,India,Delhi,141,24428000.0,,Low,No,2016,2024-09-05,
+1392,Harbor Capital PLC,70,Nigeria,,,1029000.0,5100.0,Medium,Yes,1987,2023-06-06,2024-12-23
+1393,Unity Networks Ltd,80,Nigeria,Ibadan,69,10074000.0,23300.0,Medium,No,1989,2021-05-16,2023-04-22
+1394,Yara Group Ltd,100,Egypt,Cairo,41,4011000.0,,Low,No,2011,2024-06-15,
+1395,Granite Labs Inc,80,Singapore,,10,361000.0,500.0,Low,No,1971,2019-01-27,2019-10-03
+1396,Apex Capital GmbH,40,Nigeria,,17,477000.0,4900.0,High,Yes,1975,2024-05-06,2025-12-15
+1397,Granite Networks Inc,40,Egypt,Cairo,8,273000.0,1400.0,High,Yes,2011,2019-01-04,2019-10-10
+1398,Atlas Networks LLC,20,United States,Austin,34,1705000.0,5100.0,Medium,No,1970,2018-07-19,2020-02-01
+1399,Gate Holdings Inc,60,Nigeria,Port Harcourt,245,33300000.0,,Low,Yes,1969,2023-12-10,2024-02-20
+1400,Nova Industries PLC,70,South Africa,Cape Town,35,6594000.0,30500.0,Medium,No,1994,2023-09-26,2025-06-30
+1401,Ember Logistics Ltd,100,Ghana,Accra,29,2899000.0,,Medium,Yes,2017,2018-01-18,2019-02-02
+1402,Yara Industries GmbH,60,South Africa,Cape Town,230,,67100.0,Medium,No,2010,2021-03-02,2022-10-22
+1403,Apex Partners Ltd,40,United Kingdom,Manchester,450,46156000.0,165100.0,Medium,Yes,2018,2018-09-16,2020-04-04
+1404,Zephyr Technologies GmbH,10,Nigeria,Lagos,35,5278000.0,22800.0,Medium,Yes,1976,2022-02-11,2023-06-18
+1405,Pioneer Technologies Ltd,20,Nigeria,Kano,28,519000.0,2100.0,Medium,Yes,1994,2018-12-10,2020-11-03
+1406,Fulcrum Global Inc,60,United Kingdom,London,259,13849000.0,71700.0,High,No,2012,2022-01-19,2022-12-14
+1407,Echo Solutions Inc,20,United States,New York,73,,18100.0,Medium,Yes,2012,2023-10-24,2024-01-04
+1408,Jade Partners Ltd,20,Ghana,Accra,46,5662000.0,18900.0,Medium,Yes,1989,2021-12-23,2022-06-05
+1409,Echo Partners Ltd,20,United States,Chicago,972,106468000.0,510900.0,Medium,No,1969,2021-11-21,2023-05-29
+1410,Atlas Partners PLC,40,Nigeria,Abuja,490,54937000.0,253900.0,Medium,No,2016,2024-08-02,2025-12-15
+1411,Atlas Energy PLC,20,United Arab Emirates,Dubai,1487,163881000.0,616200.0,Medium,No,1996,2018-11-28,2021-01-31
+1412,Delta Labs Ltd,80,United States,Atlanta,100,2084000.0,5100.0,Medium,No,1976,2018-10-18,2019-10-31
+1413,Pioneer Group PLC,10,United States,New York,1191,44162000.0,48200.0,Low,Yes,1966,2024-01-06,2024-10-01
+1414,Sahel Health LLC,120,Nigeria,Kano,102,14387000.0,66100.0,Medium,Yes,1994,2018-08-05,2020-09-01
+1415,Onyx Networks PLC,20,India,Mumbai,51,2552000.0,10600.0,Medium,Yes,2019,2019-03-20,2019-07-14
+1416,Apex Labs GmbH,30,Nigeria,Kano,123,3573000.0,5600.0,Low,No,1982,2022-01-31,2023-09-15
+1417,Jade Partners Inc,40,Kenya,Mombasa,110,6582000.0,53000.0,High,Yes,1989,2020-03-22,2021-12-31
+1418,Kite Services Ltd,110,Kenya,Nairobi,928,49571000.0,478400.0,High,Yes,1993,2023-05-17,2025-02-07
+1419,Jade Global GmbH,40,Canada,Toronto,253,17883000.0,28300.0,Low,No,2009,2025-03-27,2025-06-25
+1420,Tidal Group Pty Ltd,10,NG,,39,1871000.0,5300.0,Medium,No,1981,2024-10-18,2025-10-15
+1421,Unity Holdings PLC,40,United States,New York,76,11948000.0,73800.0,High,Yes,1973,2022-04-13,
+1422,Harbor Global PLC,120,South Africa,Durban,276,33408000.0,304100.0,High,Yes,1972,2021-04-28,2021-11-09
+1423,Vanta Partners Ltd,70,Canada,Vancouver,82,,31300.0,Medium,No,2002,2022-11-22,2024-11-12
+1424,Nova Capital Inc,40,Nigeria,Kano,42,903000.0,3700.0,Medium,Yes,2006,2019-04-23,2020-02-26
+1425,Dune Labs Pty Ltd,40,United Arab Emirates,Dubai,46,5473000.0,24000.0,Medium,Yes,1989,2023-01-24,
+1426,Zephyr Technologies PLC,60,United Arab Emirates,Abu Dhabi,216,28073000.0,130100.0,,No,1989,2022-08-02,2024-09-17
+1427,Gate Systems Ltd,100,Singapore,Singapore,41,1273000.0,11500.0,,Yes,1980,2024-02-05,2024-10-26
+1428,Lumen Energy PLC,90,Singapore,Singapore,80,12338000.0,29000.0,Medium,Yes,2008,2021-08-15,2023-12-12
+1429,Zen Solutions Ltd,50,United States,San Francisco,102,6060000.0,30300.0,medium,Yes,2019,2020-03-08,2020-06-14
+1430,Orion Holdings Inc,90,Nigeria,Port Harcourt,366,48449000.0,438500.0,High,Yes,2002,2024-02-18,2025-09-02
+1431,Crest Technologies Ltd,30,Nigeria,Port Harcourt,457,46656000.0,148900.0,Medium,Yes,2003,2024-07-17,
+1432,Amber Group Pty Ltd,20,,Delhi,3012,724816000.0,1643200.0,Medium,Yes,2015,2020-11-02,2021-03-07
+1433,Jade Logistics LLC,10,United Kingdom,London,127,8008000.0,13600.0,Low,No,1969,2022-08-21,2022-10-26
+1434,Vertex Networks GmbH,20,Germany,Berlin,5,264000.0,900.0,Medium,Yes,1990,2020-08-09,2020-12-29
+1435,Lagoon Labs Ltd,90,India,Bengaluru,144,9694000.0,6400.0,Low,Yes,2015,2020-04-25,2022-05-29
+1436,Nova Health Inc,10,Kenya,Mombasa,129,7309000.0,31000.0,Medium,Yes,2013,2025-03-08,2025-07-01
+1437,Quest Industries Pty Ltd,90,South Africa,Durban,248,40716000.0,48000.0,Low,No,2006,2018-05-30,2019-04-11
+1438,Baobab Energy GmbH,40,United States,,558,41524000.0,,Medium,No,2018,2022-01-03,2022-11-30
+1439,Summit Capital GmbH,60,United Kingdom,Birmingham,176,7977000.0,6300.0,Low,Yes,1976,2022-12-02,2025-01-10
+1440,Crest Systems PLC,10,Canada,Toronto,,1385000.0,5500.0,Medium,No,2003,2019-08-26,2020-05-31
+1441,Jade Holdings LLC,30,USA,Atlanta,663,,,Medium,Yes,1983,2020-08-02,2023-01-14
+1442,Fulcrum Services Ltd,110,Kenya,Nairobi,238,,32800.0,Medium,Yes,2014,2019-04-21,2019-09-05
+1443,Yara Global Ltd,100,United States,San Francisco,359,32285000.0,190600.0,High,Yes,2020,2021-08-18,2022-10-02
+1444,Lagoon Services GmbH,20,India,Bengaluru,279205,43696195500.0,,Low,No,1985,2023-06-17,2023-10-19
+1445,Kite Global Ltd,10,Egypt,Cairo,499,82646000.0,78300.0,Low,No,2016,2020-02-23,2021-12-06
+1446,Vertex Technologies PLC,20,India,Mumbai,118,13290000.0,47100.0,Medium,Yes,1965,2018-11-05,2020-05-01
+1447,Fulcrum Technologies PLC,80,Kenya,Mombasa,106,5272000.0,21800.0,Medium,No,1985,2021-02-10,2022-10-23
+1448,Kite Industries Pty Ltd,10,United States,Austin,112,3321000.0,15200.0,Medium,Yes,1971,2019-08-06,2021-08-05
+1449,Unity Group Ltd,80,United States,San Francisco,24,847000.0,6800.0,,Yes,2010,2021-08-19,2023-09-12
+1450,Meridian Industries Ltd,40,Nigeria,Port Harcourt,26,1711000.0,4600.0,Medium,No,2014,2022-09-25,2024-08-22
+1451,Riverbend Holdings LLC,60,Ghana,Accra,1618,175342000.0,226500.0,Low,Yes,1969,2020-02-29,2022-02-10
+1452,Apex Technologies GmbH,60,United Kingdom,Birmingham,202,20541000.0,72000.0,Medium,No,2007,2020-10-06,2021-02-26
+1453,Harbor Health Ltd,10,United Kingdom,Birmingham,84,1821000.0,3400.0,Low,Yes,1995,2018-12-10,2020-11-04
+1454,Lagoon Systems Ltd,10,Nigeria,Kano,486,30443000.0,314400.0,High,Yes,1974,2022-12-17,2024-01-22
+1455,Crest Systems Ltd,30,Kenya,Nairobi,357,22053000.0,86500.0,Medium,Yes,1965,2018-01-07,2018-05-26
+1456,Gate Systems GmbH,120,United Kingdom,Manchester,21,1142000.0,4400.0,Medium,No,1965,2024-09-01,2025-01-10
+1457,Nova Services Ltd,,USA,Atlanta,136,3499000.0,20600.0,High,No,1976,2022-12-13,2024-07-05
+1458,Yara Logistics Inc,10,Nigeria,Ibadan,48,6465000.0,67800.0,High,No,2011,2023-11-06,2025-09-16
+1459,Pioneer Services LLC,40,South Africa,Johannesburg,1116,212635000.0,1025000.0,Medium,No,1975,2024-09-17,2025-03-18
+1460,Gate Holdings Ltd,10,Singapore,Singapore,86,3519000.0,10800.0,Medium,Yes,2016,2020-12-15,2021-11-24
+1461,Bright Systems GmbH,30,United States,San Francisco,44,1188000.0,2100.0,Low,No,2004,2018-02-18,2019-11-12
+1462,Baobab Labs PLC,20,Kenya,Nairobi,939,202621000.0,432500.0,Medium,Yes,1969,2018-12-13,2019-06-18
+1463,Lagoon Partners Ltd,20,Kenya,Nairobi,43,2957000.0,15100.0,High,No,2009,2021-07-18,2023-12-20
+1464,Zen Holdings PLC,100,Nigeria,Lagos,65,3248000.0,15000.0,Medium,No,2008,2021-04-27,2022-11-30
+1465,Nex Health Pty Ltd,50,Nigeria,Ibadan,75,4792000.0,,Low,Yes,2007,2023-06-29,2025-02-27
+1466,Pioneer Health PLC,90,Canada,Toronto,143,18546000.0,,High,Yes,1976,2018-12-18,2019-05-15
+1467,Vertex Solutions Inc,,Nigeria,Lagos,18,451000.0,700.0,Low,No,2022,2024-06-07,2025-02-12
+1468,Crest Partners GmbH,40,Singapore,Singapore,103,9046000.0,31600.0,Medium,Yes,1990,2021-02-25,2023-01-04
+1469,Willow Holdings PLC,10,Nigeria,,21,1357000.0,5300.0,Medium,No,2010,2018-10-16,2019-10-07
+1470,Nova Energy LLC,20,Nigeria,Port Harcourt,48,2875000.0,4900.0,Low,N,2019,2019-09-08,2021-11-13
+1471,Ivory Solutions GmbH,60,United States,Chicago,423,62950000.0,202300.0,Medium,Yes,2010,2025-04-17,2025-11-13
+1472,Gate Energy Ltd,30,Germany,Berlin,121,5886000.0,22600.0,Medium,No,2008,2022-03-09,2024-02-15
+1473,Ember Labs GmbH,80,United States,Chicago,64,3275000.0,12600.0,Medium,No,1996,2024-11-16,2025-12-15
+1474,Sahel Capital LLC,90,Canada,Toronto,21,1161000.0,2600.0,Medium,No,1981,2020-08-02,2021-02-25
+1475,Meridian Logistics Inc,40,Germany,Berlin,42,1255000.0,3300.0,Medium,No,1966,2018-03-29,2018-10-27
+1476,Zephyr Networks Ltd,20,United Kingdom,Birmingham,203,7523000.0,55500.0,High,Y,2002,2018-03-14,
+1477,Apex Capital Ltd,20,,Ibadan,285,11754000.0,29700.0,Medium,Yes,2006,2019-08-26,2021-06-02
+1478,Onyx Global Ltd,50,India,Mumbai,73,5216000.0,24100.0,Medium,Yes,2007,2022-11-28,2023-08-18
+1479,Granite Health Ltd,10,United States,Austin,134,16044000.0,32400.0,Medium,Yes,1989,2020-03-14,2020-10-18
+1480,Ember Logistics Inc,70,Germany,Frankfurt,1259,49918000.0,202600.0,Medium,No,1998,2024-03-19,2025-12-06
+1481,Dune Technologies PLC,100,United States,Chicago,224,27293000.0,21300.0,Low,No,1989,2023-08-18,2024-11-16
+1482,Cedar Energy Inc,100,Ghana,Kumasi,152,49413000.0,176900.0,Medium,No,1965,2020-11-19,2022-11-21
+1483,Willow Labs LLC,20,Nigeria,Kano,46,5057000.0,13100.0,Medium,No,1970,2020-07-01,2020-11-11
+1484,Echo Solutions GmbH,100,United Kingdom,London,57,5050000.0,9100.0,Low,Yes,2016,2022-12-05,
+1485,Riverbend Systems Ltd,10,United Kingdom,London,75,3556000.0,7400.0,Medium,Yes,2007,2025-05-12,2025-12-15
+1486,Unity Labs Ltd,110,Singapore,Singapore,37,2631000.0,,low,Yes,1975,2022-10-14,2024-05-16
+1487,Dune Industries Pty Ltd,80,Ghana,Accra,40,2636000.0,5400.0,Medium,No,2007,2022-12-04,2023-12-18
+1488,Zen Health Ltd,80,Nigeria,Ibadan,496,35751000.0,144900.0,Medium,No,2009,2024-04-26,2025-01-08
+1489,Crest Group Pty Ltd,90,NG,Kano,293,29288000.0,199700.0,High,Yes,2000,2023-12-31,2024-04-24
+1490,Onyx Global PLC,40,India,Bengaluru,91,4636000.0,3700.0,Low,No,2011,2024-03-07,2025-04-20
+1491,Delta Energy Ltd,60,United Kingdom,Manchester,258,51045000.0,100500.0,Low,No,1982,2019-11-05,2022-02-10
+1492,Echo Systems LLC,80,Kenya,Mombasa,485,,,High,Yes,1973,2022-10-30,2023-05-15
+1493,Willow Technologies Pty Ltd,30,United Kingdom,Manchester,75,8741000.0,40700.0,Medium,Yes,1987,2022-12-21,2024-02-20
+1494,Fulcrum Energy Pty Ltd,20,India,Bengaluru,92,,23500.0,,Yes,2006,2023-08-12,2025-05-19
+1495,Bright Technologies Pty Ltd,100,Egypt,Cairo,21,2388000.0,8600.0,Medium,Yes,2005,2022-12-26,2025-01-03
+1496,Kite Health Inc,100,,Singapore,39,2756000.0,2200.0,Low,No,2019,2019-04-14,2021-05-11
+1497,Willow Networks Pty Ltd,90,Nigeria,Lagos,24,1131000.0,8500.0,High,No,1992,2019-01-28,2020-12-25
+1498,Quest Industries GmbH ,40,Kenya,Nairobi,72,10838000.0,13300.0,Low,Yes,1989,2020-09-19,2021-05-03
+1499,Gate Global LLC,30,Nigeria,Abuja,103,,61400.0,Medium,No,2013,2024-03-11,2024-10-30
+1500,Onyx Partners Pty Ltd,60,Kenya,Mombasa,82,7548000.0,8100.0,Low,Y,1977,2021-02-18,2021-12-17

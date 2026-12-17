@@ -1,0 +1,13 @@
+attack_type_id,attack_type,attack_category
+1,Phishing,Social Engineering
+2,Malware,Malicious Software
+3,Ransomware,Malicious Software
+4,DDoS,Network Attack
+5,Credential Stuffing / Brute Force,Access Attack
+6,SQL Injection,Application Attack
+7,Business Email Compromise,Social Engineering
+8,Insider Misuse,Insider Threat
+9,Zero-Day Exploit,Application Attack
+10,Supply Chain Attack,Third-Party Risk
+11,Cryptojacking,Malicious Software
+12,Man-in-the-Middle,Network Attack

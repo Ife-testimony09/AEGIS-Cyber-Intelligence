@@ -1,0 +1,501 @@
+attack_id,company_id,attack_type_id,attack_date,attack_type,attack_month,occurrence_count,root_cause,attack_outcome,severity,detection_method,detection_time_hours,resolution_time_hours,records_exposed,financial_loss_usd,incident_status,resolution_date
+500001,1098,3,2025-01-01,Ransomware,January,4,Misconfiguration,Partially Successful,Medium,Third-Party / Customer Report,22.8,94.5,11070.0,35630.0,Resolved,2025-01-05
+500002,1194,6,2025-01-02,SQL Injection,January,19,Unpatched Software,Partially Successful,Low,Internal Staff Report,33.5,69.4,10775.0,26560.0,Resolved,2025-01-06
+500003,1389,8,2025-01-02,Insider Misuse,January,2,Malicious Insider,Partially Successful,Low,Automated (SIEM/IDS),98.3,,1096.0,6390.0,Ongoing,
+500004,1037,2,2025-01-04,malware,January,12,Unknown,Partially Successful,Medium,Automated (SIEM/IDS),63.4,68.6,301.0,2050.0,Contained,2025-01-09
+500005,1051,2,2025-01-07,Malware,January,25,,Successful,High,Third-Party / Customer Report,17.0,24.9,960.0,226430.0,Resolved,2025-01-09
+500006,1339,1,2025-01-08,Phishing,January,90,Human Error / Social Engineering,Successful,Medium,Third-Party / Customer Report,12.8,79.7,94.0,246540.0,Resolved,2025-01-12
+500007,1264,11,2025-01-09,Cryptojacking,January,10,Unpatched Software,Successful,Medium,,74.3,,0.0,16210.0,Ongoing,
+500008,1090,5,2025-01-10,Credential Stuffing / Brute Force,January,8,Weak or Stolen Credentials,Partially Successful,Low,Internal Staff Report,31.1,39.1,377.0,10830.0,Resolved,2025-01-13
+500009,1331,3,2025-01-10,Ransomware,January,2,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),1.1,3.6,0.0,0.0,Resolved,2025-01-11
+500010,1027,9,2025-01-11,Zero-Day Exploit,Jan,1,Third-Party / Supply Chain,Blocked,Medium,Automated (SIEM/IDS),1.1,5.1,0.0,0.0,Resolved,2025-01-12
+500011,1070,3,2025-01-12,Ransomware,January,1,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.4,26.7,0.0,0.0,Resolved,2025-01-14
+500012,1288,6,2025-01-13,SQL Injection,January,3,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),0.3,17.8,0.0,0.0,Resolved,2025-01-14
+500013,1339,1,2025-01-13,Phishing,January,24,Human Error / Social Engineering,Partially Successful,Medium,Internal Staff Report,68.4,82.7,315.0,4270.0,Resolved,2025-01-19
+500014,1336,1,2025-01-13,Phishing,,58,Weak or Stolen Credentials,Successful,Medium,Internal Staff Report,88.7,96.4,101.0,18520.0,Resolved,2025-01-21
+500015,1272,12,2025-01-13,Man-in-the-Middle,January,5,,Successful,High,Automated (SIEM/IDS),110.9,123.6,157.0,37270.0,Resolved,2025-01-23
+500016,1138,3,2025-01-14,Ransomware,January,1,Unknown,Successful,Medium,Internal Staff Report,18.5,30.1,11078.0,745870.0,Resolved,2025-01-16
+500017,1264,8,2025-01-14,Insider Misuse,January,1,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),65.1,130.1,2240.0,183550.0,Resolved,2025-01-22
+500018,1032,1,2025-01-14,Phishing,January,39,Weak or Stolen Credentials,Partially Successful,Medium,Internal Staff Report,139.3,146.9,111.0,12120.0,resolved,2025-01-26
+500019,1494,1,2025-01-14,Phishing,January,7,Human Error / Social Engineering,Successful,Critical,Internal Staff Report,26.3,112.0,515.0,13440.0,Resolved,2025-01-20
+500020,1378,1,2025-01-16,Phishing,January,15,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),,14.5,0.0,0.0,Contained,2025-01-17
+500021,1181,3,2025-01-20,Ransomware,January,1,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),80.6,98.7,95032.0,342420.0,Resolved,2025-01-28
+500022,1037,11,2025-01-20,Cryptojacking,January,7,Unpatched Software,Successful,Critical,Automated (SIEM/IDS),680.4,692.3,0.0,4910.0,Resolved,2025-03-18
+500023,1130,1,2025-01-21,Phishing,January,17,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,30.7,52.9,997.0,15340.0,Resolved,2025-01-25
+500024,1388,2,2025-01-21,Malware,January,4,Human Error / Social Engineering,Successful,Critical,Internal Staff Report,476.1,551.9,226.0,15870.0,Resolved,2025-03-04
+500025,1291,7,2025-01-22,Business Email Compromise,January,2,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),101.1,112.2,11.0,3216410.0,Resolved,2025-01-31
+500026,1106,1,2025-01-22,phishing,January,37,Human Error / Social Engineering,Partially Successful,High,Internal Staff Report,118.0,140.1,83.0,8410.0,Resolved,2025-02-01
+500027,1146,1,2025-01-22,Phishing,,4,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),124.7,149.1,101.0,6780.0,Resolved,2025-02-03
+500028,1080,2,2025-01-23,Malware,January,20,Third-Party / Supply Chain,Successful,Critical,Internal Staff Report,,76.1,1151.0,,Resolved,2025-01-28
+500029,1146,7,2025-01-24,Business Email Compromise,January,3,Weak or Stolen Credentials,Successful,High,Third-Party / Customer Report,27.2,38.8,422.0,59280.0,Resolved,2025-01-27
+500030,1290,6,2025-01-24,SQL Injection,January,19,Misconfiguration,Successful,High,Automated (SIEM/IDS),51.5,59.2,33460.0,128340.0,Resolved,2025-01-29
+500031,1243,10,2025-01-24,Supply Chain Attack,January,2,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),0.1,3.1,0.0,0.0,Resolved,2025-01-25
+500032,1357,1,2025-01-24,Phishing,January,71,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.6,14.0,0.0,0.0,Resolved,2025-01-25
+500033,1413,1,2025-01-24,Phishing,January,22,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),56.3,76.5,545.0,7880.0,Resolved,2025-01-30
+500034,1172,5,2025-01-24,Credential Stuffing / Brute Force,January,109,,Successful,High,Third-Party / Customer Report,33.2,45.8,16253.0,29840.0,Resolved,2025-01-27
+500035,1294,8,2025-01-26,Insider Misuse,January,1,Malicious Insider,Successful,High,Automated (SIEM/IDS),2.4,34.0,1451.0,111700.0,Resolved,2025-01-28
+500036,1291,3,2025-01-26,Ransomware,January,2,Third-Party / Supply Chain,Successful,Critical,Automated (SIEM/IDS),9.3,88.2,34253.0,1917670.0,Resolved,2025-01-30
+500037,1357,1,2025-01-27,Phishing,January,8,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),28.9,42.1,1590.0,26610.0,Resolved,2025-01-30
+500038,1297,10,2025-01-28,Supply Chain Attack,January,2,,Blocked,Medium,Automated (SIEM/IDS),0.9,13.1,0.0,0.0,Resolved,2025-01-29
+500039,1389,3,2025-01-31,Ransomware,January,1,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),2.9,49.7,0.0,0.0,Resolved,2025-02-03
+500040,1082,1,2025-02-01,Phishing,February,9,Unknown,Successful,High,Internal Staff Report,14.3,,1369.0,5610.0,Ongoing,
+500041,1170,9,2025-02-01,Zero-Day Exploit,February,1,Zero-Day Vulnerability,Partially Successful,Medium,Automated (SIEM/IDS),117.7,141.7,543.0,28640.0,Resolved,2025-02-11
+500042,1103,4,2025-02-02,DDoS,February,4,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),47.5,57.5,0.0,6720.0,Resolved,2025-02-06
+500043,1264,7,2025-02-02,Business Email Compromise,February,7,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),1.9,4.0,0.0,0.0,Resolved,2025-02-03
+500044,1036,3,2025-02-02,Ransomware,February,2,Zero-Day Vulnerability,Partially Successful,Low,Automated (SIEM/IDS),4.6,8.9,37406.0,21770.0,Resolved,2025-02-03
+500045,1276,1,2025-02-03,Phishing,February,16,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,32.9,159.5,163.0,73660.0,Resolved,2025-02-11
+500046,1103,7,2025-02-03,Business Email Compromise,February,6,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),34.1,38.1,29.0,47650.0,Resolved,2025-02-06
+500047,1438,8,2025-02-03,Insider Misuse,February,4,Malicious Insider,Blocked,Low,Automated (SIEM/IDS),1.4,17.7,0.0,0.0,Resolved,2025-02-04
+500048,1399,12,2025-02-04,Man-in-the-Middle,February,1,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),7.1,25.0,0.0,0.0,Resolved,2025-02-06
+500049,1377,3,2025-02-04,Ransomware,February,1,,Blocked,Low,Automated (SIEM/IDS),0.7,9.3,0.0,0.0,Resolved,2025-02-05
+500050,1088,2,2025-02-05,Malware,February,3,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),61.9,109.0,387.0,54540.0,Resolved,2025-02-12
+500051,1144,1,2025-02-05,Phishing,February,27,Weak or Stolen Credentials,Successful,High,Internal Staff Report,6.1,38.7,122.0,,Resolved,2025-02-07
+500052,1441,5,2025-02-05,Credential Stuffing / Brute Force,February,122,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),2.9,12.4,0.0,0.0,Resolved,2025-02-06
+500053,1451,10,2025-02-06,Supply Chain Attack,February,2,Third-Party / Supply Chain,Partially Successful,Medium,Third-Party / Customer Report,35.7,39.5,19308.0,332200.0,Resolved,2025-02-09
+500054,1224,2,2025-02-09,Malware,February,12120,Unpatched Software,Partially Successful,Low,Internal Staff Report,34.3,43.8,498.0,4570.0,Resolved,2025-02-12
+500055,1496,6,2025-02-10,SQL Injection,February,7,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),,55.5,84395.0,65200.0,Resolved,2025-02-13
+500056,1444,3,2025-02-10,Ransomware,February,3,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.1,6.2,0.0,0.0,Resolved,2025-02-11
+500057,1311,5,2025-02-11,Credential Stuffing / Brute Force,February,59,Weak or Stolen Credentials,Partially Successful,Medium,Internal Staff Report,55.3,75.3,380.0,9840.0,Resolved,2025-02-17
+500058,1491,8,2025-02-14,Insider Misuse,February,2,Misconfiguration,Partially Successful,Low,Internal Staff Report,53.9,59.3,478.0,92330.0,Contained,2025-02-19
+500059,1384,2,2025-02-15,Malware,February,27,Zero-Day Vulnerability,Partially Successful,Low,Automated (SIEM/IDS),167.9,203.8,48.0,33720.0,Resolved,2025-03-02
+500060,1391,7,2025-02-16,Business Email Compromise,February,3,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),13.0,282.2,26.0,1840310.0,Contained,2025-02-28
+500061,1133,7,2025-02-16,Business Email Compromise,February,3,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),1.1,,0.0,0.0,ongoing,
+500062,1322,1,2025-02-16,Phishing,February,32,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,94.8,124.9,114.0,9220.0,Resolved,2025-02-25
+500063,1444,5,2025-02-18,Credential Stuffing / Brute Force,February,22,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),30.1,38.0,2127.0,83820.0,Resolved,2025-02-21
+500064,1181,1,2025-02-18,Phishing,February,26,Human Error / Social Engineering,Partially Successful,Low,Automated (SIEM/IDS),19.0,55.3,19.0,5340.0,Resolved,2025-02-21
+500065,1098,2,2025-02-18,Malware,February,2,Misconfiguration,Successful,High,Automated (SIEM/IDS),15.1,27.2,2566.0,42300.0,Resolved,2025-02-20
+500066,1310,1,2025-02-18,Phishing,February,22,Human Error / Social Engineering,Partially Successful,Low,Automated (SIEM/IDS),95.4,159.4,,7350.0,Resolved,2025-02-28
+500067,9020,5,2025-02-18,Credential Stuffing / Brute Force,February,22,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),30.1,38.0,2127.0,83820.0,Resolved,2025-02-21
+500068,1328,2,2025-02-19,Malware,February,9,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),68.1,94.4,300.0,248100.0,contained,2025-02-25
+500069,1429,6,2025-02-20,SQL Injection,Feb,14,Misconfiguration,Partially Successful,High,Third-Party / Customer Report,139.3,162.6,676.0,40510.0,Contained,2025-03-04
+500070,1197,1,2025-02-20,Phishing,February,49,Weak or Stolen Credentials,Successful,Critical,Third-Party / Customer Report,47.6,73.7,1035.0,24760.0,resolved,2025-02-25
+500071,1240,1,2025-02-21,Phishing,February,27,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),2.9,,0.0,0.0,Ongoing,
+500072,1047,1,2025-02-21,Phishing,February,19,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.6,5.4,0.0,0.0,Resolved,2025-02-22
+500073,1027,4,2025-02-22,DDoS,February,6,,Successful,Medium,Automated (SIEM/IDS),57.8,62.0,0.0,57050.0,Resolved,2025-02-27
+500074,1092,4,2025-02-23,DDoS,Feb,2,Unknown,Successful,High,Automated (SIEM/IDS),74.1,107.1,0.0,43870.0,Contained,2025-03-03
+500075,1470,3,2025-02-23,Ransomware,February,2,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),3.0,15.6,0.0,0.0,Resolved,2025-02-24
+500076,1430,4,2025-02-24,DDoS,February,15,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),0.2,58.3,0.0,0.0,Resolved,2025-02-27
+500077,1388,8,2025-02-24,Insider Misuse,February,1,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),15.9,26.8,22452.0,58580.0,Resolved,2025-02-26
+500078,1388,8,2025-02-24,Insider Misuse,February,1,Misconfiguration,Successful,Medium,,15.9,26.8,22452.0,58580.0,Resolved,2025-02-26
+500079,1476,3,2025-02-25,Ransomware,February,3,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),-1.0,7.4,0.0,0.0,Resolved,2025-02-26
+500080,1053,1,2025-02-25,Phishing,February,15,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),817.0,822.3,178.0,2430.0,Resolved,2025-05-05
+500081,1270,5,2025-02-26,Credential Stuffing / Brute Force,February,8,Weak or Stolen Credentials,Blocked,Medium,,0.2,30.7,0.0,0.0,Resolved,2025-02-28
+500082,1137,6,2025-02-26,SQL Injection,February,8,Unpatched Software,Successful,Medium,Internal Staff Report,37.4,55.2,18762.0,169320.0,Resolved,2025-03-02
+500083,1092,3,2025-02-26,Ransomware,February,3,Unpatched Software,Partially Successful,Low,Automated (SIEM/IDS),8.3,,20160.0,12910.0,ongoing,
+500084,1034,8,2025-02-26,Insider Misuse,February,1,Malicious Insider,Successful,High,Third-Party / Customer Report,6.3,43.1,7553.0,445250.0,Resolved,2025-02-28
+500085,1002,2,2025-02-28,Malware,Feb,2,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),3.1,17.2,0.0,0.0,Resolved,2025-03-01
+500086,1003,11,2025-02-28,Cryptojacking,February,21520,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),,,0.0,6270.0,Ongoing,
+500087,1276,1,2025-02-28,Phishing,February,16,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),91.4,144.2,513.0,15060.0,Resolved,2025-03-10
+500088,1003,11,2025-02-28,Cryptojacking,February,21520,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),137.9,,0.0,6270.0,Ongoing,
+500089,1389,9,2025-03-02,Zero-Day Exploit,March,3,Zero-Day Vulnerability,Successful,High,Automated (SIEM/IDS),44.2,120.8,19327.0,222000.0,Resolved,2025-03-09
+500090,1407,1,2025-03-03,Phishing,March,61,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),2.2,28.2,0.0,0.0,Resolved,2025-03-05
+500091,1291,7,2025-03-03,Business Email Compromise,March,2,Unknown,Successful,Medium,Third-Party / Customer Report,48.8,70.2,60.0,719720.0,Resolved,2025-03-08
+500092,1135,2,2025-03-04,Malware,March,10,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),-1.0,33.7,0.0,0.0,Resolved,2025-03-06
+500093,1092,4,2025-03-06,DDoS,March,43,Unknown,Successful,High,Internal Staff Report,128.8,142.9,0.0,81970.0,Resolved,2025-03-17
+500094,1482,10,2025-03-06,Supply Chain Attack,March,1,Unpatched Software,Successful,High,Automated (SIEM/IDS),35.9,100.5,115623.0,618490.0,Resolved,2025-03-12
+500095,1290,1,2025-03-07,Phishing,March,41,Human Error / Social Engineering,Partially Successful,High,Internal Staff Report,73.2,79.2,18.0,11360.0,Resolved,2025-03-14
+500096,1204,5,2025-03-08,Credential Stuffing / Brute Force,March,93,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),15.5,26.5,797.0,25870.0,Resolved,2025-03-10
+500097,1495,10,2025-03-09,Supply Chain Attack,March,2,Third-Party / Supply Chain,Successful,High,Third-Party / Customer Report,2.7,12.9,33774.0,173390.0,Resolved,2025-03-10
+500098,1187,9,2025-03-10,Zero-Day Exploit,March,1,Zero-Day Vulnerability,Successful,Medium,Automated (SIEM/IDS),16.0,34.2,3792.0,949700.0,Resolved,2025-03-12
+500099,1413,1,2025-03-12,Phishing,March,28,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),116.7,123.1,101.0,17890.0,Resolved,2025-03-22
+500100,1149,3,2025-03-12,Ransomware,March,2,Unpatched Software,Partially Successful,Low,Third-Party / Customer Report,151.3,158.9,3796.0,191670.0,Contained,2025-03-25
+500101,1413,1,2025-03-12,Phishing,March,28,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),116.7,123.1,101.0,17890.0,Resolved,2025-03-22
+500102,1351,11,2025-03-14,Cryptojacking,March,3,Weak or Stolen Credentials,Blocked,Low,,6.1,22.7,0.0,0.0,Resolved,2025-03-15
+500103,1035,2,2025-03-14,Malware,March,8,Weak or Stolen Credentials,Partially Successful,Medium,Third-Party / Customer Report,23.6,68.1,445.0,10340.0,Resolved,2025-03-17
+500104,1070,5,2025-03-14,Credential Stuffing / Brute Force,March,744,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),53.9,81.5,322.0,31800.0,Resolved,2025-03-20
+500105,1310,2,2025-03-16,Malware,Mar,15,Unknown,Blocked,Low,Automated (SIEM/IDS),0.2,2.5,0.0,0.0,Resolved,2025-03-17
+500106,1488,10,2025-03-16,Supply Chain Attack,March,3,Third-Party / Supply Chain,Partially Successful,Medium,Third-Party / Customer Report,13.3,15.5,,79110.0,Resolved,2025-03-17
+500107,1070,2,2025-03-16,Malware,March,3,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),1.2,26.7,0.0,0.0,Resolved,2025-03-18
+500108,1130,4,2025-03-16,DDoS,March,2,Misconfiguration,Partially Successful,Medium,Internal Staff Report,30.6,46.3,0.0,15520.0,Resolved,2025-03-19
+500109,1088,1,2025-03-18,Phishing,March,10,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.9,20.8,0.0,0.0,Resolved,2025-03-19
+500110,1420,2,2025-03-19,Malware,March,36,Unpatched Software,Successful,Critical,Third-Party / Customer Report,6.9,10.3,1606.0,220270.0,Contained,2025-03-20
+500111,1037,2,2025-03-19,Malware,March,9,Human Error / Social Engineering,Partially Successful,High,,23.0,47.0,19.0,,Resolved,2025-03-21
+500112,1461,12,2025-03-20,Man-in-the-Middle,March,3,Misconfiguration,Successful,High,Automated (SIEM/IDS),110.0,145.8,544.0,78800.0,Resolved,2025-03-31
+500113,1347,5,2025-03-23,Credential Stuffing / Brute Force,March,35,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),11.0,39.1,15447.0,11100.0,Resolved,2025-03-25
+500114,1261,6,2025-03-24,SQL Injection,March,2,Third-Party / Supply Chain,Blocked,Medium,Automated (SIEM/IDS),0.2,26.9,0.0,0.0,Resolved,2025-03-26
+500115,1281,1,2025-03-24,Phishing,March,5,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,6.2,35.7,78.0,2630.0,Resolved,2025-03-26
+500116,1459,4,2025-03-24,DDoS,March,23,Unknown,Blocked,Low,Automated (SIEM/IDS),5.2,11.4,0.0,0.0,Resolved,2025-03-25
+500117,1216,7,2025-03-25,Business Email Compromise,March,4,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.6,84.9,0.0,0.0,Resolved,2025-03-29
+500118,1103,2,2025-03-26,Malware,March,13,Misconfiguration,Blocked,Medium,,1.0,13.0,0.0,0.0,Resolved,2025-03-27
+500119,1389,3,2025-03-27,Ransomware,March,2,Human Error / Social Engineering,Successful,Medium,Internal Staff Report,79.1,99.0,68189.0,208360.0,Resolved,2025-04-04
+500120,1326,2,2025-03-29,Malware,March,24,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),7.8,31.7,508.0,,Resolved,2025-03-31
+500121,1326,2,2025-03-29,MALWARE,March,24,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),7.8,31.7,508.0,12170.0,Resolved,2025-03-31
+500122,1377,6,2025-04-03,SQL Injection,April,8,Misconfiguration,Successful,High,Internal Staff Report,26.8,44.5,34149.0,212390.0,Resolved,2025-04-06
+500123,1391,1,2025-04-04,Phishing,April,41,Human Error / Social Engineering,Partially Successful,Medium,Internal Staff Report,12.4,30.5,56.0,6240.0,Resolved,2025-04-06
+500124,1130,2,2025-04-06,malware,April,2,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),3.8,8.2,0.0,0.0,Resolved,2025-04-07
+500125,1426,5,2025-04-06,Credential Stuffing / Brute Force,Apr,15,,Partially Successful,Low,Internal Staff Report,79.7,83.4,,17640.0,Resolved,2025-04-13
+500126,1088,5,2025-04-07,Credential Stuffing / Brute Force,April,23,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),3.9,98.9,0.0,0.0,Contained,2025-04-12
+500127,1109,7,2025-04-08,Business Email Compromise,April,2,,Blocked,Low,Automated (SIEM/IDS),3.7,14.9,0.0,0.0,Resolved,2025-04-09
+500128,1482,2,2025-04-09,Malware,April,2,Unpatched Software,Successful,High,Internal Staff Report,136.0,164.4,,60930.0,resolved,2025-04-21
+500129,1311,11,2025-04-10,Cryptojacking,April,17,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),3.6,9.5,0.0,0.0,Resolved,2025-04-11
+500130,1251,11,2025-04-11,Cryptojacking,April,3,Unknown,Successful,Critical,Automated (SIEM/IDS),1.0,21.8,0.0,8440.0,Contained,2025-04-12
+500131,1103,1,2025-04-11,Phishing,April,28,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,52.6,66.4,624.0,7850.0,Resolved,2025-04-16
+500132,1243,1,2025-04-11,Phishing,April,18,Unknown,Successful,High,Third-Party / Customer Report,28.4,40.0,362.0,232700.0,Resolved,2025-04-14
+500133,1401,1,2025-04-13,Phishing,April,14,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.7,3.5,0.0,0.0,Resolved,2025-04-14
+500134,1088,12,2025-04-13,MAN-IN-THE-MIDDLE,April,3,Human Error / Social Engineering,Partially Successful,High,Automated (SIEM/IDS),19.5,40.7,2.0,34780.0,Resolved,2025-04-15
+500135,1452,5,2025-04-14,Credential Stuffing / Brute Force,April,21,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.4,18.3,0.0,0.0,Resolved,2025-04-15
+500136,1188,7,2025-04-14,Business Email Compromise,April,2,Weak or Stolen Credentials,Partially Successful,Low,Third-Party / Customer Report,40.8,45.6,59.0,34210.0,Resolved,2025-04-17
+500137,1098,2,2025-04-15,Malware,April,9,Unpatched Software,Partially Successful,Medium,Internal Staff Report,90.3,101.6,169.0,13090.0,Resolved,2025-04-23
+500138,1133,5,2025-04-16,Credential Stuffing / Brute Force,April,63,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),,10.1,0.0,0.0,Resolved,2025-04-17
+500139,1105,1,2025-04-17,Phishing,April,20,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),16.1,45.6,152.0,29370.0,Resolved,2025-04-19
+500140,1092,6,2025-04-18,SQL Injection,April,20,Unknown,Successful,High,Internal Staff Report,59.8,108.2,166058.0,666900.0,Resolved,2025-04-25
+500141,1163,3,2025-04-18,ransomware,April,3,Third-Party / Supply Chain,Successful,High,Automated (SIEM/IDS),358.6,399.3,10142.0,,Resolved,2025-05-19
+500142,1471,7,2025-04-18,Business Email Compromise,April,2,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.4,9.4,0.0,0.0,Resolved,2025-04-19
+500143,1323,8,2025-04-19,Insider Misuse,April,1,Malicious Insider,Blocked,Medium,Automated (SIEM/IDS),0.1,6.9,0.0,0.0,Resolved,2025-04-20
+500144,1092,6,2025-04-20,SQL Injection,April,7,Misconfiguration,Partially Successful,Medium,Third-Party / Customer Report,129.4,147.6,8471.0,14570.0,Resolved,2025-05-02
+500145,1452,1,2025-04-23,Phishing,April,6,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),24.2,,443.0,2840.0,Ongoing,
+500146,1157,1,2025-04-23,Phishing,April,49,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),,200.0,21.0,4880.0,Resolved,2025-05-09
+500147,1355,5,2025-04-25,Credential Stuffing / Brute Force,April,19,Weak or Stolen Credentials,Successful,Medium,Third-Party / Customer Report,35.0,61.8,375.0,13510.0,Resolved,2025-04-29
+500148,1109,4,2025-04-26,DDoS,April,20,Unknown,Blocked,Low,Automated (SIEM/IDS),0.3,15.9,0.0,0.0,Resolved,2025-04-27
+500149,1222,7,2025-04-27,Business Email Compromise,April,3,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,5.9,274.7,7.0,162140.0,Resolved,2025-05-09
+500150,1131,11,2025-04-27,Cryptojacking,April,4,Unpatched Software,Partially Successful,High,Automated (SIEM/IDS),72.1,138.6,0.0,22670.0,Resolved,2025-05-06
+500151,1347,7,2025-04-28,Business Email Compromise,April,1,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),22.6,58.8,8.0,4180.0,Contained,2025-05-01
+500152,1436,5,2025-04-28,Credential Stuffing / Brute Force,April,10,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),1.3,13.4,0.0,0.0,Resolved,2025-04-29
+500153,1100,1,2025-05-01,Phishing,May,10,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),0.3,18.2,0.0,0.0,Resolved,2025-05-02
+500154,1383,2,2025-05-02,Malware,May,2,Unknown,Successful,High,Third-Party / Customer Report,16.6,33.7,2580.0,,Resolved,2025-05-04
+500155,1090,2,2025-05-02,Malware,May,2,Unpatched Software,Successful,Critical,Automated (SIEM/IDS),199.8,230.4,185.0,171890.0,Resolved,2025-05-20
+500156,1429,2,2025-05-03,Malware,May,1,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.1,51.5,0.0,0.0,Resolved,2025-05-06
+500157,1238,10,2025-05-04,Supply Chain Attack,May,2,Third-Party / Supply Chain,Partially Successful,Low,Internal Staff Report,5.7,24.0,3026.0,11890.0,Resolved,2025-05-05
+500158,1329,7,2025-05-04,Business Email Compromise,May,1,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.8,8.5,0.0,0.0,Resolved,2025-05-05
+500159,1245,3,2025-05-05,Ransomware,May,2,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),1.5,10.6,0.0,0.0,Resolved,2025-05-06
+500160,1216,2,2025-05-06,Malware,May,3,Unpatched Software,Successful,High,Internal Staff Report,32.9,37.4,4302.0,15120.0,Resolved,2025-05-09
+500161,1479,1,2025-05-07,Phishing,May,76,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),1.6,19.9,41.0,23800.0,Resolved,2025-05-08
+500162,1013,6,2025-05-08,SQL Injection,May,12,Unknown,Successful,High,Automated (SIEM/IDS),184.1,316.1,113403.0,25640.0,Resolved,2025-05-29
+500163,1334,5,2025-05-08,Credential Stuffing / Brute Force,May,23459,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),1.6,14.9,0.0,0.0,Resolved,2025-05-09
+500164,1461,2,2025-05-08,Malware,May,6,Unpatched Software,Successful,Medium,Internal Staff Report,93.7,123.9,,13420.0,Resolved,2025-05-17
+500165,1403,2,2025-05-09,Malware,May,14,Unpatched Software,Successful,Medium,,23.7,25.5,519.0,385210.0,Resolved,2025-05-11
+500166,1444,4,2025-05-11,DDoS,May,7,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),139.5,155.7,0.0,76910.0,Resolved,2025-05-23
+500167,1454,5,2025-05-12,Credential Stuffing / Brute Force,May,11,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.3,12.6,0.0,0.0,resolved,2025-05-13
+500168,1369,3,2025-05-13,Ransomware,May,2,Unknown,Successful,Medium,Third-Party / Customer Report,236.8,298.7,17840.0,89550.0,Resolved,2025-06-04
+500169,1115,1,2025-05-15,Phishing,May,12,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),169.8,212.9,72.0,9420.0,Resolved,2025-05-31
+500170,1037,3,2025-05-16,Ransomware,May,2,Unpatched Software,Partially Successful,Medium,Internal Staff Report,430.6,457.3,9120.0,121330.0,Resolved,2025-06-22
+500171,1388,1,2025-05-17,Phishing,May,20,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,4.4,31.0,110.0,1450.0,Contained,2025-05-19
+500172,1238,11,2025-05-17,Cryptojacking,May,3,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),30.8,69.9,,0.0,Resolved,2025-05-21
+500173,1290,5,2025-05-17,Credential Stuffing / Brute Force,May,12,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),,31.7,0.0,0.0,Resolved,2025-05-19
+500174,1412,7,2025-05-17,Business Email Compromise,May,3,,Successful,Medium,Automated (SIEM/IDS),9.4,20.2,10.0,52380.0,Contained,2025-05-18
+500175,1193,1,2025-05-18,Phishing,May,23,Third-Party / Supply Chain,Successful,,Third-Party / Customer Report,23.4,36.9,1387.0,12020.0,Resolved,2025-05-20
+500176,1431,6,2025-05-18,SQL Injection,May,64,Third-Party / Supply Chain,Blocked,Low,Automated (SIEM/IDS),0.8,61.1,0.0,0.0,Resolved,2025-05-21
+500177,1114,8,2025-05-18,Insider Misuse,May,2,Malicious Insider,Partially Successful,Low,Automated (SIEM/IDS),65.0,98.0,1081.0,,Resolved,2025-05-25
+500178,1420,1,2025-05-19,Phishing,May,21,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),2.1,,85.0,84460.0,Ongoing,
+500179,1102,1,2025-05-20,Phishing,May,124,Human Error / Social Engineering,Partially Successful,High,Internal Staff Report,33.5,53.9,54.0,6260.0,Resolved,2025-05-24
+500180,1197,1,2025-05-20,Phishing,May,26,Weak or Stolen Credentials,Successful,Medium,Third-Party / Customer Report,17.6,22.5,703.0,9030.0,Resolved,2025-05-21
+500181,9044,1,2025-05-20,Phishing,May,26,Weak or Stolen Credentials,Successful,Medium,Third-Party / Customer Report,17.6,22.5,703.0,9030.0,Resolved,2025-05-21
+500182,1179,2,2025-05-21,Malware,May,8,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.2,8.7,0.0,0.0,Resolved,2025-05-22
+500183,1099,7,2025-05-21,Business Email Compromise,May,1,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),677.8,681.4,61.0,716930.0,Resolved,2025-07-17
+500184,1058,4,2025-05-23,DDoS,May,12,Unknown,Blocked,Medium,Automated (SIEM/IDS),0.9,26.5,,0.0,resolved,2025-05-25
+500185,1311,8,2025-05-23,Insider Misuse,May,1,,Successful,Medium,Internal Staff Report,57.0,187.6,9225.0,158060.0,Resolved,2025-06-02
+500186,1237,9,2025-05-24,Zero-Day Exploit,May,3,Zero-Day Vulnerability,Partially Successful,,Automated (SIEM/IDS),49.5,57.0,1293.0,16340.0,Resolved,2025-05-29
+500187,1463,1,2025-05-25,Phishing,May,37,Unknown,Blocked,Medium,Automated (SIEM/IDS),0.8,9.2,0.0,0.0,Resolved,2025-05-26
+500188,1028,7,2025-05-26,Business Email Compromise,May,2,Malicious Insider,Partially Successful,Medium,Automated (SIEM/IDS),4.3,14.2,16.0,17310.0,Resolved,2025-05-27
+500189,1181,5,2025-05-27,Credential Stuffing / Brute Force,May,113,Weak or Stolen Credentials,Partially Successful,High,Automated (SIEM/IDS),49.9,104.9,372.0,3040.0,Contained,2025-06-03
+500190,1496,5,2025-05-27,Credential Stuffing / Brute Force,May,30,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),90.0,94.4,573.0,8250.0,Resolved,2025-06-03
+500191,1485,7,2025-05-28,Business Email Compromise,May,2,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.7,23.5,0.0,0.0,Resolved,2025-05-29
+500192,1331,3,2025-05-29,Ransomware,May,1,Human Error / Social Engineering,Successful,Critical,Third-Party / Customer Report,3.6,13.5,11075.0,23550.0,Resolved,2025-05-30
+500193,1290,10,2025-06-03,SUPPLY CHAIN ATTACK,June,1,Third-Party / Supply Chain,Successful,Medium,Third-Party / Customer Report,,48.4,9339.0,408880.0,Resolved,2025-06-07
+500194,1339,7,2025-06-03,Business Email Compromise,June,2,Human Error / Social Engineering,Partially Successful,Medium,Internal Staff Report,35.1,,28.0,10290.0,Ongoing,
+500195,1498,5,2025-06-04,Credential Stuffing / Brute Force,Jun,6,Weak or Stolen Credentials,Partially Successful,Medium,Automated (SIEM/IDS),38.5,80.7,89.0,1640.0,Resolved,2025-06-09
+500196,1410,1,2025-06-05,Phishing,June,1,Unpatched Software,Successful,Critical,Third-Party / Customer Report,9.2,63.7,113.0,73090.0,Resolved,2025-06-08
+500197,1038,1,2025-06-05,phishing,June,46,Human Error / Social Engineering,Successful,Critical,Third-Party / Customer Report,6.7,19.2,2340.0,94490.0,Resolved,2025-06-06
+500198,1291,2,2025-06-07,Malware,June,10,Human Error / Social Engineering,Successful,High,Internal Staff Report,87.3,161.3,66.0,191280.0,Resolved,2025-06-17
+500199,1281,2,2025-06-07,Malware,June,3,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.1,10.0,0.0,0.0,Resolved,2025-06-08
+500200,1120,3,2025-06-08,Ransomware,June,1,Unpatched Software,Successful,High,Automated (SIEM/IDS),32.8,57.1,8245.0,272110.0,Resolved,2025-06-12
+500201,1391,6,2025-06-11,SQL Injection,June,6,Misconfiguration,Successful,High,Automated (SIEM/IDS),118.9,141.9,42810.0,162500.0,Resolved,2025-06-21
+500202,1311,2,2025-06-11,Malware,June,8,Third-Party / Supply Chain,Successful,High,Third-Party / Customer Report,22.8,53.1,1075.0,122840.0,Resolved,2025-06-14
+500203,1277,1,2025-06-12,Phishing,June,19,Human Error / Social Engineering,Successful,Medium,Internal Staff Report,54.1,67.7,,13560.0,Contained,2025-06-17
+500204,1462,1,2025-06-12,Phishing,June,13,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,60.0,89.3,230.0,2740.0,Resolved,2025-06-18
+500205,1344,4,2025-06-13,DDoS,June,14,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),0.3,106.8,0.0,,Resolved,2025-06-18
+500206,1243,11,2025-06-13,Cryptojacking,June,9,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),2.9,11.5,0.0,0.0,Contained,2025-06-14
+500207,1303,4,2025-06-14,DDoS,June,3,Unknown,Blocked,Low,Automated (SIEM/IDS),2.8,4.8,0.0,0.0,Resolved,2025-06-15
+500208,1096,3,2025-06-15,Ransomware,June,5,Unknown,Successful,Medium,Automated (SIEM/IDS),118.0,184.5,32550.0,471550.0,Resolved,2025-06-27
+500209,1090,5,2025-06-17,Credential Stuffing / Brute Force,June,183,Weak or Stolen Credentials,Partially Successful,Medium,Internal Staff Report,19.4,41.9,162.0,10110.0,contained,2025-06-19
+500210,1205,5,2025-06-19,Credential Stuffing / Brute Force,June,25,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),6.5,24.2,2754.0,82300.0,Resolved,2025-06-21
+500211,1306,6,2025-06-19,SQL Injection,June,9,Misconfiguration,Successful,Critical,Third-Party / Customer Report,2.2,,14680.0,188610.0,Ongoing,
+500212,1413,5,2025-06-20,Credential Stuffing / Brute Force,June,31,Weak or Stolen Credentials,Successful,Critical,Third-Party / Customer Report,80.1,97.5,244.0,682760.0,Resolved,2025-06-28
+500213,1136,11,2025-06-20,Cryptojacking,June,2,Unknown,Partially Successful,Low,,39.3,61.6,0.0,2940.0,Resolved,2025-06-24
+500214,1328,1,2025-06-20,Phishing,June,79,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),15.3,68.8,86.0,,Resolved,2025-06-23
+500215,1209,1,2025-06-21,Phishing,June,5,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),4.0,17.0,0.0,0.0,Resolved,2025-06-22
+500216,1181,1,2025-06-23,Phishing,June,16,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),3.4,,0.0,0.0,Ongoing,
+500217,1478,4,2025-06-25,DDoS,June,35,Unknown,Partially Successful,Medium,Internal Staff Report,87.3,115.0,0.0,13160.0,Contained,2025-07-03
+500218,1045,1,2025-06-25,Phishing,June,92,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),25.8,31.7,286.0,35380.0,Resolved,2025-06-28
+500219,1387,6,2025-06-25,SQL Injection,June,6,Misconfiguration,Successful,High,Internal Staff Report,43.0,51.1,22725.0,339980.0,Resolved,2025-06-29
+500220,1395,1,2025-06-25,Phishing,June,16,Human Error / Social Engineering,Successful,High,Internal Staff Report,229.3,281.3,829.0,20380.0,Resolved,2025-07-16
+500221,1184,1,2025-06-26,Phishing,June,24,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,22.4,,631.0,113960.0,Ongoing,
+500222,1346,6,2025-06-26,SQL Injection,June,5,Misconfiguration,Partially Successful,Low,Automated (SIEM/IDS),4.1,8.4,21165.0,5030.0,Resolved,2025-06-27
+500223,1459,9,2025-06-28,Zero-Day Exploit,June,1,Unpatched Software,Partially Successful,Medium,Automated (SIEM/IDS),32.4,56.7,3579.0,49740.0,Resolved,2025-07-02
+500224,1331,4,2025-06-28,DDoS,June,12,Unknown,Partially Successful,Medium,Internal Staff Report,50.9,55.0,0.0,13550.0,Resolved,2025-07-03
+500225,1291,1,2025-06-29,Phishing,June,10,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),97.2,111.3,77.0,389330.0,Contained,2025-07-08
+500226,1261,2,2025-06-30,Malware,June,22,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.5,28.8,0.0,0.0,Resolved,2025-07-02
+500227,1291,6,2025-07-01,SQL Injection,July,16,Misconfiguration,Successful,High,Automated (SIEM/IDS),10.2,26.8,78713.0,368860.0,Resolved,2025-07-03
+500228,1385,6,2025-07-01,SQL Injection,July,9,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),1.4,10.0,0.0,0.0,Resolved,2025-07-02
+500229,1261,6,2025-07-02,SQL Injection,July,4,Unpatched Software,Blocked,Medium,Automated (SIEM/IDS),0.2,8.6,0.0,0.0,Resolved,2025-07-03
+500230,1157,1,2025-07-04,Phishing,July,34,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),238.5,250.9,1026.0,19160.0,Resolved,2025-07-24
+500231,1157,1,2025-07-04,Phishing,July,34,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),238.5,250.9,1026.0,19160.0,Resolved,2025-07-24
+500232,1108,4,2025-07-06,DDoS,July,5,Misconfiguration,Blocked,Medium,Automated (SIEM/IDS),2.2,18.7,0.0,0.0,Resolved,2025-07-07
+500233,1236,7,2025-07-06,Business Email Compromise,July,2,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),1.2,11.8,0.0,0.0,Contained,2025-07-07
+500234,1286,2,2025-07-07,Malware,July,6,Unpatched Software,Successful,High,Internal Staff Report,42.7,54.1,1761.0,176220.0,Resolved,2025-07-11
+500235,1459,4,2025-07-08,DDoS,July,27,Unknown,Partially Successful,High,Automated (SIEM/IDS),66.6,73.9,0.0,7130.0,Resolved,2025-07-14
+500236,1438,5,2025-07-08,Credential Stuffing / Brute Force,July,56,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),49.0,309.5,,32190.0,Contained,2025-07-23
+500237,1140,11,2025-07-09,Cryptojacking,July,7,Misconfiguration,Successful,,Internal Staff Report,120.5,125.2,0.0,7020.0,Resolved,2025-07-20
+500238,1019,9,2025-07-10,Zero-Day Exploit,July,1,Zero-Day Vulnerability,Successful,High,Third-Party / Customer Report,49.9,65.9,60184.0,315710.0,Resolved,2025-07-15
+500239,1049,3,2025-07-11,Ransomware,July,1,Unpatched Software,Partially Successful,Medium,Internal Staff Report,60.6,65.9,57697.0,161360.0,Resolved,2025-07-16
+500240,1445,1,2025-07-12,phishing,July,5,,Partially Successful,High,Automated (SIEM/IDS),21.8,86.4,29.0,3020.0,Resolved,2025-07-16
+500241,1131,2,2025-07-12,Malware,July,13,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.0,,0.0,,Ongoing,
+500242,1192,11,2025-07-13,Cryptojacking,July,6,Unknown,Blocked,Low,Automated (SIEM/IDS),2.9,10.4,0.0,0.0,Resolved,2025-07-14
+500243,1053,2,2025-07-14,Malware,July,5,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),5.3,36.4,0.0,,Resolved,2025-07-16
+500244,9012,2,2025-07-14,Malware,July,5,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),5.3,36.4,0.0,0.0,Resolved,2025-07-16
+500245,1209,3,2025-07-15,ransomware,July,4,Unpatched Software,Partially Successful,High,,22.3,73.4,2347.0,73000.0,Resolved,2025-07-19
+500246,1291,10,2025-07-17,Supply Chain Attack,July,2,Third-Party / Supply Chain,Partially Successful,High,Third-Party / Customer Report,34.4,36.4,35315.0,75940.0,Resolved,2025-07-20
+500247,1092,6,2025-07-17,SQL Injection,July,8,Unpatched Software,Successful,High,Automated (SIEM/IDS),39.6,75.6,168846.0,94250.0,Resolved,2025-07-22
+500248,1242,2,2025-07-19,Malware,July,3,Third-Party / Supply Chain,Successful,High,Automated (SIEM/IDS),29.8,111.0,2950.0,12860.0,Resolved,2025-07-25
+500249,1337,1,2025-07-20,Phishing,July,25,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,54.2,,43.0,31680.0,Ongoing,
+500250,1437,6,2025-07-21,SQL Injection,July,3,Misconfiguration,Successful,Critical,Third-Party / Customer Report,78.1,159.8,10715.0,34960.0,Resolved,2025-07-31
+500251,1401,6,2025-07-21,SQL Injection,July,15,Unpatched Software,Partially Successful,Low,Internal Staff Report,40.5,50.6,1154.0,44850.0,Resolved,2025-07-25
+500252,1153,1,2025-07-21,Phishing,July,92,Human Error / Social Engineering,Partially Successful,Low,Automated (SIEM/IDS),55.2,63.6,34.0,4090.0,resolved,2025-07-26
+500253,1401,10,2025-07-23,Supply Chain Attack,July,3,Weak or Stolen Credentials,Successful,Medium,Third-Party / Customer Report,52.8,57.8,167485.0,800720.0,Resolved,2025-07-28
+500254,1144,2,2025-07-23,Malware,July,13,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),2.9,30.2,0.0,0.0,Resolved,2025-07-25
+500255,1090,1,2025-07-24,Phishing,July,31,Misconfiguration,Successful,Critical,Automated (SIEM/IDS),20.0,37.6,74.0,45340.0,Resolved,2025-07-26
+500256,1410,6,2025-07-26,SQL Injection,July,6,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),,44.3,21903.0,56500.0,Resolved,2025-07-29
+500257,1412,10,2025-07-26,Supply Chain Attack,July,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),215.5,242.1,236164.0,50540.0,Resolved,2025-08-14
+500258,1413,10,2025-07-28,Supply Chain Attack,July,3,Third-Party / Supply Chain,Partially Successful,High,Third-Party / Customer Report,72.1,88.1,4245.0,113740.0,Resolved,2025-08-04
+500259,1069,1,2025-07-28,Phishing,July,9,Human Error / Social Engineering,Successful,,Internal Staff Report,64.5,73.4,220.0,101270.0,contained,2025-08-03
+500260,1149,1,2025-07-29,Phishing,,14,Human Error / Social Engineering,Successful,High,Internal Staff Report,48.4,55.5,27.0,29360.0,Resolved,2025-08-03
+500261,1195,5,2025-07-30,Credential Stuffing / Brute Force,July,43,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),0.5,25.3,0.0,0.0,Resolved,2025-08-01
+500262,1312,1,2025-08-03,Phishing,August,36,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,24.4,31.0,91.0,8050.0,Resolved,2025-08-06
+500263,1441,11,2025-08-03,Cryptojacking,August,3,Unpatched Software,Successful,High,Third-Party / Customer Report,48.6,61.3,0.0,158780.0,Resolved,2025-08-08
+500264,1008,1,2025-08-04,Phishing,August,8,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),2.4,13.7,0.0,0.0,Resolved,2025-08-05
+500265,1194,2,2025-08-04,Malware,August,3,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),,47.3,0.0,0.0,Resolved,2025-08-06
+500266,1351,11,2025-08-05,Cryptojacking,August,4,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),6.7,8.3,0.0,35530.0,Resolved,2025-08-06
+500267,1455,2,2025-08-05,Malware,August,1,Human Error / Social Engineering,Successful,High,Internal Staff Report,13.9,49.3,1142.0,74000.0,Resolved,2025-08-08
+500268,1020,3,2025-08-06,Ransomware,August,1,Zero-Day Vulnerability,Partially Successful,Medium,Third-Party / Customer Report,44.7,54.2,7357.0,102610.0,Resolved,2025-08-10
+500269,1299,1,2025-08-08,Phishing,August,32,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),68.3,87.1,508.0,17120.0,Resolved,2025-08-14
+500270,1277,3,2025-08-09,Ransomware,August,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),6.8,18.5,35039.0,295420.0,Contained,2025-08-10
+500271,1216,2,2025-08-10,Malware,August,12,Human Error / Social Engineering,Partially Successful,High,Third-Party / Customer Report,24.2,37.3,90.0,,Resolved,2025-08-13
+500272,1357,1,2025-08-10,Phishing,August,47,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),200.0,213.1,337.0,,Resolved,2025-08-27
+500273,1003,1,2025-08-11,Phishing,August,31,Weak or Stolen Credentials,Successful,Medium,Internal Staff Report,40.3,56.4,113.0,12410.0,Resolved,2025-08-15
+500274,1095,7,2025-08-11,Business Email Compromise,August,4,Human Error / Social Engineering,Successful,Medium,,16.2,37.7,387.0,893530.0,Resolved,2025-08-13
+500275,1109,10,2025-08-11,Supply Chain Attack,August,1,Unpatched Software,Successful,Medium,Internal Staff Report,97.0,108.6,10131.0,762780.0,Resolved,2025-08-20
+500276,1070,3,2025-08-12,RANSOMWARE,August,1,Unpatched Software,Partially Successful,High,Internal Staff Report,26.8,32.8,7356.0,179150.0,Resolved,2025-08-15
+500277,1226,3,2025-08-12,Ransomware,August,2,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.0,8.8,0.0,0.0,Contained,2025-08-13
+500278,1056,3,2025-08-13,Ransomware,August,2,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.3,8.0,0.0,0.0,Resolved,2025-08-14
+500279,1197,3,2025-08-13,Ransomware,August,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),5.7,66.4,6298.0,484720.0,Resolved,2025-08-16
+500280,1252,5,2025-08-14,Credential Stuffing / Brute Force,August,34,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.3,25.2,0.0,0.0,Resolved,2025-08-16
+500281,1471,5,2025-08-14,CREDENTIAL STUFFING / BRUTE FORCE,August,19,Weak or Stolen Credentials,Partially Successful,Medium,Third-Party / Customer Report,48.7,54.9,47.0,,Resolved,2025-08-19
+500282,1389,9,2025-08-18,Zero-Day Exploit,August,2,Unknown,Partially Successful,Medium,Internal Staff Report,129.6,145.0,11978.0,18390.0,Resolved,2025-08-30
+500283,1391,4,2025-08-19,DDoS,August,29,Unknown,Successful,High,Internal Staff Report,175.1,185.2,0.0,209300.0,Resolved,2025-09-03
+500284,1343,1,2025-08-20,Phishing,August,11,Human Error / Social Engineering,Successful,Critical,Automated (SIEM/IDS),188.0,264.2,128.0,4030.0,Resolved,2025-09-08
+500285,1444,1,2025-08-21,Phishing,August,13,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),492.8,561.6,203.0,49460.0,Resolved,2025-10-04
+500286,1115,11,2025-08-22,Cryptojacking,August,12,Unpatched Software,Successful,Medium,Internal Staff Report,90.5,94.8,0.0,1890.0,Resolved,2025-08-29
+500287,1092,11,2025-08-23,Cryptojacking,August,5,Misconfiguration,Successful,High,Third-Party / Customer Report,40.6,70.3,,81230.0,Resolved,2025-08-27
+500288,1275,4,2025-08-24,DDoS,August,9,Unknown,Successful,Medium,Automated (SIEM/IDS),40.9,49.4,0.0,28300.0,Resolved,2025-08-28
+500289,1165,1,2025-08-25,Phishing,August,9,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),5.6,39.9,0.0,0.0,Resolved,2025-08-27
+500290,1114,1,2025-08-25,Phishing,,21,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),2.6,5.7,,0.0,Resolved,2025-08-26
+500291,1219,2,2025-08-26,Malware,August,6,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),1.7,10.9,0.0,0.0,Resolved,2025-08-27
+500292,1471,6,2025-08-28,SQL Injection,August,6,,Partially Successful,Medium,Automated (SIEM/IDS),8.8,55.1,2485.0,24640.0,Resolved,2025-08-31
+500293,1388,2,2025-08-29,Malware,August,2,Unpatched Software,Successful,High,Third-Party / Customer Report,17.4,19.0,171.0,99150.0,Resolved,2025-08-30
+500294,1092,1,2025-08-29,Phishing,August,47,Human Error / Social Engineering,Partially Successful,Low,Third-Party / Customer Report,27.3,39.5,15.0,29950.0,Resolved,2025-09-01
+500295,1262,2,2025-08-30,Malware,August,26,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),6.5,11.3,458.0,6440.0,Resolved,2025-08-31
+500296,1480,2,2025-08-30,Malware,August,5,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),4.7,13.4,0.0,0.0,Contained,2025-08-31
+500297,1278,9,2025-09-01,Zero-Day Exploit,September,1,Zero-Day Vulnerability,Partially Successful,Medium,Internal Staff Report,36.3,51.0,11343.0,9490.0,Resolved,2025-09-05
+500298,1238,4,2025-09-04,DDoS,September,20,Unknown,Successful,Medium,Third-Party / Customer Report,97.8,108.2,0.0,244270.0,Resolved,2025-09-13
+500299,1389,9,2025-09-05,Zero-Day Exploit,September,2,Unpatched Software,Successful,High,Third-Party / Customer Report,49.2,108.5,5922.0,26260.0,Resolved,2025-09-12
+500300,1109,1,2025-09-06,Phishing,September,72,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.5,8.7,0.0,0.0,Resolved,2025-09-07
+500301,1237,2,2025-09-06,Malware,September,13,Unknown,Partially Successful,Medium,Third-Party / Customer Report,73.8,81.9,144.0,11550.0,Resolved,2025-09-13
+500302,1431,10,2025-09-07,Supply Chain Attack,September,2,Third-Party / Supply Chain,Successful,High,Automated (SIEM/IDS),25.2,,31215.0,351120.0,Ongoing,
+500303,1095,1,2025-09-07,Phishing,September,14,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),19.0,51.4,280.0,7780.0,Resolved,2025-09-10
+500304,1337,2,2025-09-07,Malware,September,1,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),1.9,9.3,0.0,0.0,Resolved,2025-09-08
+500305,1205,2,2025-09-08,Malware,September,7,Third-Party / Supply Chain,Successful,,Automated (SIEM/IDS),12.8,20.6,2209.0,9960.0,Resolved,2025-09-09
+500306,1146,5,2025-09-09,Credential Stuffing / Brute Force,September,53,Weak or Stolen Credentials,Successful,Medium,Third-Party / Customer Report,11.1,25.5,2003.0,11820.0,Resolved,2025-09-11
+500307,1224,2,2025-09-10,Malware,September,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),96.6,111.6,860.0,53890.0,Resolved,2025-09-19
+500308,1406,10,2025-09-10,Supply Chain Attack,September,1,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.1,13.4,0.0,0.0,Resolved,2025-09-11
+500309,1238,7,2025-09-10,Business Email Compromise,September,2,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),1.6,42.2,33.0,10940.0,Resolved,2025-09-12
+500310,1224,2,2025-09-10,Malware,September,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),96.6,111.6,860.0,53890.0,Resolved,2025-09-19
+500311,1035,1,2025-09-12,Phishing,September,24638,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),20.5,52.3,131.0,6060.0,Resolved,2025-09-15
+500312,1019,4,2025-09-12,DDoS,September,1,Unknown,Partially Successful,Low,Third-Party / Customer Report,5.1,10.8,0.0,46850.0,Resolved,2025-09-13
+500313,1088,2,2025-09-12,Malware,September,1,Third-Party / Supply Chain,Successful,Medium,Internal Staff Report,51.9,99.0,166.0,81880.0,Contained,2025-09-19
+500314,1077,1,2025-09-14,Phishing,September,6,Human Error / Social Engineering,Successful,Critical,Automated (SIEM/IDS),59.8,,151.0,35910.0,Ongoing,
+500315,1471,5,2025-09-14,Credential Stuffing / Brute Force,September,34,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),2.6,22.9,0.0,0.0,Contained,2025-09-15
+500316,1278,2,2025-09-14,Malware,September,23,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),117.6,167.1,1035.0,30060.0,Resolved,2025-09-25
+500317,1133,7,2025-09-15,Business Email Compromise,September,4,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),32.7,48.1,62.0,,Resolved,2025-09-19
+500318,1009,3,2025-09-15,Ransomware,September,2,Third-Party / Supply Chain,Blocked,Low,Automated (SIEM/IDS),0.5,10.0,0.0,0.0,Contained,2025-09-16
+500319,1291,2,2025-09-16,Malware,September,5,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),24.1,27.0,4825.0,71220.0,Resolved,2025-09-19
+500320,1275,1,2025-09-16,Phishing,September,10,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),39.1,46.0,501.0,21590.0,Resolved,2025-09-19
+500321,1461,4,2025-09-16,DDoS,September,10,Misconfiguration,Successful,Critical,Third-Party / Customer Report,158.8,164.4,0.0,62730.0,Resolved,2025-09-29
+500322,1291,1,2025-09-18,Phishing,September,42,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),,20.8,468.0,158450.0,Resolved,2025-09-19
+500323,1126,1,2025-09-18,Phishing,September,35,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),3.0,44.9,0.0,0.0,Resolved,2025-09-20
+500324,1115,4,2025-09-20,DDoS,September,37,Unknown,Successful,Medium,Internal Staff Report,37.2,77.6,0.0,,Resolved,2025-09-25
+500325,1280,3,2025-09-20,Ransomware,September,3,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),,287.8,31696.0,3820000.0,Resolved,2025-10-12
+500326,1153,7,2025-09-20,Business Email Compromise,September,3,Unknown,Successful,High,Internal Staff Report,16.8,80.6,10.0,,Resolved,2025-09-24
+500327,1404,6,2025-09-22,SQL Injection,September,2,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),2.5,52.6,15847.0,13300.0,Resolved,2025-09-25
+500328,1099,3,2025-09-22,Ransomware,September,1,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),135.6,170.6,52504.0,213480.0,Resolved,2025-10-05
+500329,1242,5,2025-09-22,Credential Stuffing / Brute Force,September,63,Unknown,Successful,High,Automated (SIEM/IDS),70.8,77.2,10103.0,12120.0,Resolved,2025-09-28
+500330,1328,1,2025-09-23,Phishing,September,23,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,218.1,221.2,381.0,14230.0,Resolved,2025-10-12
+500331,1310,5,2025-09-26,Credential Stuffing / Brute Force,September,24,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),2.8,8.4,0.0,0.0,Resolved,2025-09-27
+500332,1204,9,2025-09-27,Zero-Day Exploit,September,2,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),,25.3,153986.0,132240.0,Resolved,2025-09-29
+500333,1311,5,2025-09-28,Credential Stuffing / Brute Force,September,134,Weak or Stolen Credentials,Partially Successful,Low,Third-Party / Customer Report,18.3,97.3,1284.0,11760.0,Resolved,2025-10-03
+500334,1131,4,2025-09-29,DDoS,September,2,,Successful,Critical,Third-Party / Customer Report,228.0,321.9,0.0,11430.0,Resolved,2025-10-22
+500335,1018,1,2025-09-29,Phishing,September,22,Unknown,Successful,Medium,Third-Party / Customer Report,14.0,37.1,187.0,9090.0,Resolved,2025-10-01
+500336,1345,2,2025-09-30,malware,September,6,Unpatched Software,Successful,High,Automated (SIEM/IDS),287.0,307.1,900.0,47690.0,Resolved,2025-10-24
+500337,1056,4,2025-10-01,DDoS,October,79,Misconfiguration,Partially Successful,Medium,Third-Party / Customer Report,9.5,15.8,0.0,20390.0,Resolved,2025-10-02
+500338,1351,11,2025-10-01,Cryptojacking,October,2,Unknown,Blocked,Medium,Automated (SIEM/IDS),2.3,16.9,0.0,0.0,Resolved,2025-10-02
+500339,1444,4,2025-10-01,DDoS,October,13,Misconfiguration,Successful,Critical,Internal Staff Report,8.5,15.7,0.0,53250.0,Resolved,2025-10-02
+500340,1100,8,2025-10-02,Insider Misuse,October,1,Weak or Stolen Credentials,Successful,High,,8.2,19.0,4062.0,473500.0,resolved,2025-10-03
+500341,1399,2,2025-10-03,Malware,October,8,Unknown,Successful,Critical,Third-Party / Customer Report,65.9,122.0,1359.0,24420.0,Resolved,2025-10-11
+500342,1187,3,2025-10-04,Ransomware,October,2,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.2,5.4,0.0,0.0,Resolved,2025-10-05
+500343,1459,5,2025-10-04,Credential Stuffing / Brute Force,October,52,Weak or Stolen Credentials,Partially Successful,Medium,Third-Party / Customer Report,18.3,58.3,98.0,32770.0,Resolved,2025-10-07
+500344,1459,1,2025-10-04,Phishing,October,23,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),287.3,297.5,375.0,6120.0,Contained,2025-10-28
+500345,1311,3,2025-10-04,Ransomware,October,2,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),2.9,14.1,0.0,0.0,Resolved,2025-10-05
+500346,1091,5,2025-10-05,Credential Stuffing / Brute Force,October,10,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),61.5,129.3,4612.0,25740.0,Resolved,2025-10-13
+500347,1462,1,2025-10-05,Phishing,October,13,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),42.7,48.6,946.0,32370.0,Resolved,2025-10-09
+500348,1092,1,2025-10-06,Phishing,,50,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),1480.9,1518.3,71.0,4480.0,Contained,2026-02-08
+500349,1145,5,2025-10-06,Credential Stuffing / Brute Force,October,55,Unknown,Partially Successful,Low,Automated (SIEM/IDS),21.5,31.6,208.0,3360.0,Contained,2025-10-08
+500350,1410,4,2025-10-06,DDoS,October,8,Unknown,Blocked,Medium,Automated (SIEM/IDS),0.5,4.1,0.0,,Resolved,2025-10-07
+500351,1302,11,2025-10-07,Cryptojacking,October,4,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),1.0,8.4,0.0,0.0,Resolved,2025-10-08
+500352,1444,1,2025-10-07,Phishing,October,18,Human Error / Social Engineering,Partially Successful,High,Internal Staff Report,54.0,,10.0,7420.0,Ongoing,
+500353,1092,5,2025-10-07,Credential Stuffing / Brute Force,October,13,Weak or Stolen Credentials,Successful,High,Internal Staff Report,39.8,47.3,2360.0,12640.0,Contained,2025-10-10
+500354,1037,3,2025-10-08,Ransomware,October,3,Human Error / Social Engineering,Successful,High,Internal Staff Report,17.9,37.0,13884.0,271890.0,Resolved,2025-10-10
+500355,1388,6,2025-10-10,SQL Injection,October,3,Misconfiguration,Successful,High,Automated (SIEM/IDS),66.1,92.9,41320.0,101190.0,Resolved,2025-10-16
+500356,1080,4,2025-10-10,DDoS,October,56,Misconfiguration,Successful,Medium,Third-Party / Customer Report,11.4,16.7,0.0,37630.0,Resolved,2025-10-11
+500357,1403,2,2025-10-10,Malware,October,4,Zero-Day Vulnerability,Successful,High,Automated (SIEM/IDS),37.2,56.5,433.0,130380.0,Resolved,2025-10-14
+500358,1366,4,2025-10-10,DDoS,October,3,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.4,5.7,0.0,0.0,Contained,2025-10-11
+500359,1291,5,2025-10-10,Credential Stuffing / Brute Force,October,23,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),0.2,8.8,0.0,0.0,Resolved,2025-10-11
+500360,1277,5,2025-10-11,CREDENTIAL STUFFING / BRUTE FORCE,October,22,Weak or Stolen Credentials,Successful,High,Automated (SIEM/IDS),83.3,98.2,2432.0,10150.0,Resolved,2025-10-19
+500361,1177,1,2025-10-12,Phishing,October,9,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),1.3,7.1,0.0,0.0,Resolved,2025-10-13
+500362,1079,1,2025-10-12,Phishing,Oct,50,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.1,25.1,0.0,0.0,Resolved,2025-10-14
+500363,1451,2,2025-10-12,malware,October,9,Unknown,Blocked,Low,Automated (SIEM/IDS),1.5,21.2,0.0,0.0,Contained,2025-10-13
+500364,1092,3,2025-10-13,Ransomware,October,2,Unknown,Partially Successful,High,Automated (SIEM/IDS),87.3,102.8,12550.0,23950.0,resolved,2025-10-21
+500365,1051,5,2025-10-13,Credential Stuffing / Brute Force,October,24,Unknown,Successful,Critical,Automated (SIEM/IDS),11.1,93.6,4714.0,5770.0,Contained,2025-10-17
+500366,1391,2,2025-10-14,Malware,,9,Unpatched Software,Successful,High,Third-Party / Customer Report,6.9,113.0,532.0,,Resolved,2025-10-19
+500367,1145,1,2025-10-15,Phishing,October,7,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),2.2,20.9,,0.0,Resolved,2025-10-16
+500368,1098,1,2025-10-15,Phishing,October,45,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),73.4,120.9,952.0,13500.0,Resolved,2025-10-24
+500369,1498,3,2025-10-17,Ransomware,October,4,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),1.9,22.1,0.0,,Resolved,2025-10-18
+500370,1253,11,2025-10-17,Cryptojacking,October,18,Weak or Stolen Credentials,Partially Successful,Low,Internal Staff Report,7.1,12.8,0.0,4010.0,Resolved,2025-10-18
+500371,1114,8,2025-10-19,Insider Misuse,October,2,Malicious Insider,Blocked,Medium,Automated (SIEM/IDS),1.2,19.1,0.0,0.0,Resolved,2025-10-20
+500372,1420,1,2025-10-20,Phishing,Oct,11,Human Error / Social Engineering,Successful,Medium,Internal Staff Report,2.2,16.4,155.0,17200.0,Contained,2025-10-21
+500373,1451,2,2025-10-22,Malware,October,8,Unpatched Software,Successful,High,Third-Party / Customer Report,625.3,669.1,2610.0,125580.0,Resolved,2025-12-15
+500374,9040,2,2025-10-22,Malware,October,8,Unpatched Software,Successful,High,Third-Party / Customer Report,625.3,669.1,2610.0,125580.0,Resolved,2025-12-15
+500375,1291,2,2025-10-23,Malware,Oct,4,Unknown,Blocked,Low,Automated (SIEM/IDS),2.4,35.4,0.0,0.0,Resolved,2025-10-25
+500376,1085,2,2025-10-24,Malware,,18,Unpatched Software,Blocked,Medium,Automated (SIEM/IDS),1.0,9.1,0.0,0.0,Resolved,2025-10-25
+500377,1035,6,2025-10-25,SQL Injection,October,34,Misconfiguration,Successful,High,Automated (SIEM/IDS),20.1,117.6,9300.0,110540.0,Resolved,2025-10-30
+500378,1114,1,2025-10-26,Phishing,Oct,66,Misconfiguration,Successful,High,Automated (SIEM/IDS),20.3,28.8,1318.0,74170.0,Resolved,2025-10-28
+500379,1207,1,2025-10-27,Phishing,October,44,Weak or Stolen Credentials,Blocked,,Automated (SIEM/IDS),2.8,8.8,0.0,0.0,Resolved,2025-10-28
+500380,9013,1,2025-10-27,PHISHING,October,44,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),2.8,8.8,0.0,0.0,Resolved,2025-10-28
+500381,1174,10,2025-10-28,Supply Chain Attack,October,4,Third-Party / Supply Chain,Successful,High,Third-Party / Customer Report,50.5,63.1,68363.0,1013170.0,Resolved,2025-11-02
+500382,9027,10,2025-10-28,Supply Chain Attack,October,4,Third-Party / Supply Chain,Successful,,Third-Party / Customer Report,50.5,63.1,68363.0,1013170.0,Resolved,2025-11-02
+500383,1096,6,2025-10-29,SQL Injection,October,4,Unpatched Software,Partially Successful,Medium,Automated (SIEM/IDS),73.1,90.8,10415.0,24190.0,Resolved,2025-11-05
+500384,1180,3,2025-10-29,Ransomware,October,2,Unpatched Software,Successful,Medium,Third-Party / Customer Report,115.9,130.7,14990.0,655070.0,Contained,2025-11-08
+500385,1087,1,2025-10-30,Phishing,October,10,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),59.1,82.8,103.0,21970.0,Resolved,2025-11-05
+500386,1087,1,2025-10-30,Phishing,October,10,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),59.1,82.8,103.0,21970.0,Resolved,2025-11-05
+500387,1336,4,2025-10-31,DDoS,October,5,Unknown,Partially Successful,Medium,Internal Staff Report,9.7,15.8,0.0,20580.0,Resolved,2025-11-01
+500388,1045,1,2025-11-01,Phishing,November,20,Third-Party / Supply Chain,Partially Successful,High,Automated (SIEM/IDS),,52.4,113.0,8170.0,Resolved,2025-11-05
+500389,1181,3,2025-11-01,ransomware,November,2,Unpatched Software,Successful,High,Internal Staff Report,56.6,,35285.0,656280.0,Ongoing,
+500390,1219,4,2025-11-02,DDoS,November,12,Unknown,Successful,High,Internal Staff Report,10.7,18.3,0.0,244170.0,Resolved,2025-11-03
+500391,1237,4,2025-11-02,DDoS,November,53,,Successful,High,Automated (SIEM/IDS),55.1,68.6,0.0,103110.0,Contained,2025-11-07
+500392,1328,2,2025-11-03,Malware,November,16,Unpatched Software,Partially Successful,High,Automated (SIEM/IDS),389.7,406.2,,5300.0,Resolved,2025-12-06
+500393,1431,8,2025-11-03,Insider Misuse,November,2,Malicious Insider,Partially Successful,Medium,Internal Staff Report,,15.8,205.0,31040.0,Resolved,2025-11-04
+500394,1291,3,2025-11-03,Ransomware,November,3,Misconfiguration,Partially Successful,High,Automated (SIEM/IDS),34.3,,1682.0,560920.0,Ongoing,
+500395,1357,1,2025-11-04,Phishing,Nov,37,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.1,78.8,0.0,0.0,Contained,2025-11-08
+500396,1310,2,2025-11-06,Malware,November,4,Zero-Day Vulnerability,Blocked,Medium,Automated (SIEM/IDS),1.5,24.7,0.0,0.0,Resolved,2025-11-08
+500397,1190,4,2025-11-07,DDoS,November,10,Unknown,Successful,High,Third-Party / Customer Report,,38.3,0.0,58080.0,Resolved,2025-11-10
+500398,1399,9,2025-11-07,Zero-Day Exploit,November,1,Zero-Day Vulnerability,Partially Successful,High,Automated (SIEM/IDS),104.9,278.2,,23750.0,Resolved,2025-11-23
+500399,9048,4,2025-11-07,DDoS,November,10,Unknown,Successful,High,Third-Party / Customer Report,30.5,38.3,0.0,58080.0,resolved,2025-11-10
+500400,1034,4,2025-11-08,DDoS,,21,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),38.5,41.9,0.0,110690.0,Resolved,2025-11-11
+500401,1238,1,2025-11-08,Phishing,November,34,Unpatched Software,Partially Successful,Medium,Internal Staff Report,66.4,76.1,301.0,4000.0,Resolved,2025-11-14
+500402,1037,11,2025-11-08,Cryptojacking,November,10,Human Error / Social Engineering,Successful,High,Internal Staff Report,129.3,145.4,0.0,92610.0,Resolved,2025-11-20
+500403,1237,2,2025-11-08,Malware,November,6,Unpatched Software,Blocked,Medium,Automated (SIEM/IDS),8.9,20.6,0.0,0.0,Resolved,2025-11-09
+500404,1496,5,2025-11-08,Credential Stuffing / Brute Force,November,51,Weak or Stolen Credentials,Blocked,Medium,Automated (SIEM/IDS),3.7,41.9,,0.0,resolved,2025-11-10
+500405,1328,1,2025-11-09,Phishing,November,10,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),467.8,546.0,85.0,,Resolved,2025-12-21
+500406,1145,1,2025-11-09,Phishing,November,6,Human Error / Social Engineering,Successful,Critical,Automated (SIEM/IDS),5.4,31.6,136.0,31440.0,Resolved,2025-11-11
+500407,1264,3,2025-11-10,Ransomware,Nov,1,Unpatched Software,Successful,Critical,Automated (SIEM/IDS),10.7,25.0,55796.0,173500.0,Resolved,2025-11-12
+500408,1115,7,2025-11-13,Business Email Compromise,November,2,Human Error / Social Engineering,Successful,High,Internal Staff Report,9.6,159.0,190.0,326730.0,Resolved,2025-11-20
+500409,1017,5,2025-11-13,Credential Stuffing / Brute Force,November,30,Weak or Stolen Credentials,Partially Successful,Medium,Third-Party / Customer Report,41.5,44.8,305.0,11390.0,Resolved,2025-11-16
+500410,1256,7,2025-11-15,Business Email Compromise,November,3,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.6,5.7,0.0,0.0,Resolved,2025-11-16
+500411,1328,7,2025-11-15,Business Email Compromise,November,7,,Partially Successful,Medium,Automated (SIEM/IDS),30.1,31.8,3.0,14990.0,Resolved,2025-11-18
+500412,1407,3,2025-11-15,Ransomware,November,2,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.1,2.5,0.0,0.0,Resolved,2025-11-16
+500413,1490,4,2025-11-15,DDoS,November,13,Misconfiguration,Successful,Critical,Third-Party / Customer Report,92.2,124.9,,50000.0,Resolved,2025-11-24
+500414,1066,6,2025-11-15,SQL Injection,November,3,Misconfiguration,Partially Successful,High,Internal Staff Report,82.9,105.9,11697.0,89880.0,Resolved,2025-11-23
+500415,9001,7,2025-11-15,Business Email Compromise,November,7,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),30.1,31.8,3.0,14990.0,Resolved,2025-11-18
+500416,1006,11,2025-11-17,Cryptojacking,November,1,Unknown,Successful,Critical,Automated (SIEM/IDS),46.3,74.1,0.0,14470.0,Resolved,2025-11-22
+500417,1154,4,2025-11-17,DDoS,November,6,Unknown,Blocked,Medium,Automated (SIEM/IDS),0.7,,0.0,0.0,Ongoing,
+500418,1158,9,2025-11-17,Zero-Day Exploit,November,1,Unknown,Blocked,Low,Automated (SIEM/IDS),1.4,,0.0,0.0,Ongoing,
+500419,1181,1,2025-11-17,Phishing,November,47,Human Error / Social Engineering,Partially Successful,Medium,Third-Party / Customer Report,8.3,37.4,39.0,11860.0,Resolved,2025-11-19
+500420,1411,1,2025-11-17,Phishing,November,4,Human Error / Social Engineering,Successful,Critical,Third-Party / Customer Report,49.1,111.2,4693.0,14770.0,Resolved,2025-11-24
+500421,1281,4,2025-11-18,DDoS,November,5,Unknown,Successful,High,Internal Staff Report,11.0,85.2,0.0,84150.0,Resolved,2025-11-22
+500422,1407,1,2025-11-19,Phishing,November,49,Human Error / Social Engineering,Partially Successful,,Automated (SIEM/IDS),43.2,75.6,111.0,16300.0,Resolved,2025-11-24
+500423,1211,10,2025-11-19,Supply Chain Attack,November,4,Third-Party / Supply Chain,Successful,High,Automated (SIEM/IDS),108.7,191.5,25399.0,367660.0,Resolved,2025-12-01
+500424,1437,11,2025-11-20,Cryptojacking,November,4,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),4.7,16.0,0.0,16840.0,Resolved,2025-11-21
+500425,1336,7,2025-11-20,Business Email Compromise,November,2,Weak or Stolen Credentials,Successful,Medium,Internal Staff Report,2.3,21.2,104.0,106010.0,Resolved,2025-11-21
+500426,1433,1,2025-11-23,Phishing,November,48,Human Error / Social Engineering,Partially Successful,Low,Automated (SIEM/IDS),195.8,202.4,2.0,,Resolved,2025-12-10
+500427,1246,1,2025-11-24,Phishing,November,21,Unknown,Blocked,Low,Automated (SIEM/IDS),0.1,13.3,0.0,0.0,Resolved,2025-11-25
+500428,1114,7,2025-11-25,Business Email Compromise,,6,Weak or Stolen Credentials,Successful,,Automated (SIEM/IDS),31.5,62.2,8.0,1807130.0,Resolved,2025-11-29
+500429,9010,7,2025-11-25,Business Email Compromise,November,6,,Successful,High,Automated (SIEM/IDS),31.5,62.2,8.0,1807130.0,Resolved,2025-11-29
+500430,1080,2,2025-11-26,Malware,November,14,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),1.1,13.6,0.0,0.0,Resolved,2025-11-27
+500431,1082,1,2025-11-27,Phishing,November,44,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),37.8,62.2,97.0,3900.0,Resolved,2025-12-01
+500432,1410,1,2025-11-27,Phishing,November,4,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.1,28.4,0.0,0.0,Resolved,2025-11-29
+500433,1096,1,2025-11-30,Phishing,November,14,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,34.5,109.4,196.0,34470.0,Resolved,2025-12-06
+500434,1468,1,2025-11-30,Phishing,November,95,Human Error / Social Engineering,Blocked,Low,Automated (SIEM/IDS),0.4,6.7,0.0,0.0,Contained,2025-12-01
+500435,1226,5,2025-11-30,Credential Stuffing / Brute Force,November,25,Weak or Stolen Credentials,Successful,High,Third-Party / Customer Report,19.2,29.4,447.0,28490.0,Resolved,2025-12-02
+500436,1277,2,2025-12-01,Malware,December,1,Human Error / Social Engineering,Successful,Medium,Third-Party / Customer Report,80.7,94.8,1886.0,65730.0,Resolved,2025-12-08
+500437,1198,7,2025-12-01,Business Email Compromise,December,11,Unknown,Successful,High,Third-Party / Customer Report,,29.2,,122120.0,Resolved,2025-12-03
+500438,1292,3,2025-12-02,Ransomware,December,2,,Blocked,Low,Automated (SIEM/IDS),,17.9,0.0,0.0,Resolved,2025-12-03
+500439,1377,4,2025-12-02,DDOS,December,9,Misconfiguration,Successful,Medium,Automated (SIEM/IDS),65.5,87.3,0.0,45610.0,Resolved,2025-12-08
+500440,1468,2,2025-12-07,Malware,December,21,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),54.4,124.3,143.0,1840.0,Resolved,2025-12-15
+500441,1387,1,2025-12-08,Phishing,December,60,Human Error / Social Engineering,Successful,Critical,Automated (SIEM/IDS),41.0,69.3,750.0,4980.0,Resolved,2025-12-12
+500442,1151,8,2025-12-08,Insider Misuse,December,1,Weak or Stolen Credentials,Blocked,Medium,,,5.4,0.0,0.0,Resolved,2025-12-09
+500443,1296,9,2025-12-08,Zero-Day Exploit,December,1,Zero-Day Vulnerability,Blocked,Medium,Automated (SIEM/IDS),0.2,10.3,0.0,,Resolved,2025-12-09
+500444,1064,2,2025-12-09,Malware,December,16,Human Error / Social Engineering,Blocked,,Automated (SIEM/IDS),0.4,37.1,0.0,0.0,Contained,2025-12-11
+500445,1037,12,2025-12-09,Man-in-the-Middle,December,3,Misconfiguration,Blocked,Medium,Automated (SIEM/IDS),3.9,,0.0,0.0,Ongoing,
+500446,1133,1,2025-12-10,Phishing,December,17,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),15.8,26.6,68.0,27790.0,Resolved,2025-12-12
+500447,1445,12,2025-12-10,Man-in-the-Middle,December,6,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),2.6,18.9,318.0,43690.0,Resolved,2025-12-11
+500448,1451,3,2025-12-10,Ransomware,December,1,Unpatched Software,Successful,Medium,Automated (SIEM/IDS),78.4,88.6,21212.0,352380.0,Contained,2025-12-17
+500449,1144,1,2025-12-10,Phishing,December,11,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),4.6,21.6,0.0,0.0,Contained,2025-12-11
+500450,1335,1,2025-12-12,Phishing,December,20,Human Error / Social Engineering,Successful,Critical,Third-Party / Customer Report,27.2,38.9,685.0,13600.0,Contained,2025-12-15
+500451,1485,5,2025-12-13,Credential Stuffing / Brute Force,Dec,25,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),93.2,105.8,4788.0,14280.0,Resolved,2025-12-21
+500452,1412,1,2025-12-13,Phishing,December,54,Human Error / Social Engineering,Successful,High,Internal Staff Report,13.4,25.5,234.0,29720.0,Resolved,2025-12-15
+500453,1453,7,2025-12-13,Business Email Compromise,December,2,Weak or Stolen Credentials,Partially Successful,Medium,Third-Party / Customer Report,24.6,42.3,2.0,6990.0,Resolved,2025-12-16
+500454,1186,3,2025-12-13,Ransomware,December,1,Unpatched Software,Successful,High,Automated (SIEM/IDS),40.8,55.5,13766.0,774160.0,Resolved,2025-12-17
+500455,1490,4,2025-12-14,DDoS,December,37,Unknown,Partially Successful,Low,Automated (SIEM/IDS),146.5,157.1,0.0,109110.0,Contained,2025-12-27
+500456,1115,5,2025-12-14,Credential Stuffing / Brute Force,December,23,Weak or Stolen Credentials,Successful,Critical,Automated (SIEM/IDS),27.9,119.9,760.0,113200.0,Contained,2025-12-20
+500457,1099,1,2025-12-15,Phishing,December,30,Human Error / Social Engineering,Successful,Medium,Automated (SIEM/IDS),31.3,36.8,357.0,20140.0,Resolved,2025-12-18
+500458,1391,1,2025-12-15,Phishing,December,11,Human Error / Social Engineering,Successful,High,Automated (SIEM/IDS),,,679.0,21030.0,Ongoing,
+500459,1109,4,2025-12-16,DDoS,December,5,Unknown,Successful,Medium,Internal Staff Report,10.3,,0.0,73950.0,Ongoing,
+500460,1291,1,2025-12-16,Phishing,December,36,,Successful,Medium,Automated (SIEM/IDS),43.0,62.9,202.0,62530.0,Resolved,2025-12-20
+500461,1343,5,2025-12-16,Credential Stuffing / Brute Force,December,29,Unknown,Partially Successful,Medium,Automated (SIEM/IDS),98.7,,151.0,8310.0,Ongoing,
+500462,1095,11,2025-12-17,Cryptojacking,December,4,,Successful,High,Internal Staff Report,100.7,122.1,,36460.0,Resolved,2025-12-27
+500463,1465,3,2025-12-18,Ransomware,December,2,Misconfiguration,Successful,High,Automated (SIEM/IDS),42.2,92.4,28404.0,317300.0,Resolved,2025-12-23
+500464,1413,4,2025-12-19,DDOS,December,10,,Successful,Medium,Third-Party / Customer Report,86.7,,0.0,29400.0,Ongoing,
+500465,1316,2,2025-12-19,Malware,December,11,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),,12.4,0.0,0.0,Resolved,2025-12-20
+500466,1243,4,2025-12-19,DDoS,December,5,Misconfiguration,Successful,Medium,Third-Party / Customer Report,8.7,17.8,0.0,1529850.0,Contained,2025-12-20
+500467,1346,6,2025-12-20,SQL Injection,December,18,Unknown,Successful,High,Automated (SIEM/IDS),,21.3,101417.0,88080.0,Contained,2025-12-21
+500468,1488,8,2025-12-20,Insider Misuse,,1,Malicious Insider,Blocked,Medium,Automated (SIEM/IDS),2.0,10.4,0.0,0.0,Resolved,2025-12-21
+500469,1070,1,2025-12-20,Phishing,December,13,Unknown,Partially Successful,Low,Third-Party / Customer Report,6.7,10.0,98.0,3650.0,Resolved,2025-12-21
+500470,1496,7,2025-12-20,Business Email Compromise,December,4,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,46.2,,159.0,40090.0,Ongoing,
+500471,1164,2,2025-12-21,Malware,December,3,Human Error / Social Engineering,Partially Successful,Low,Automated (SIEM/IDS),58.0,66.9,423.0,8350.0,Contained,2025-12-26
+500472,1096,1,2025-12-21,Phishing,December,4,Human Error / Social Engineering,Partially Successful,Medium,Automated (SIEM/IDS),-1.0,,20.0,2180.0,Ongoing,
+500473,1131,3,2025-12-22,Ransomware,December,1,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),0.1,51.6,0.0,0.0,Resolved,2025-12-25
+500474,1156,1,2025-12-22,Phishing,December,41,Human Error / Social Engineering,Partially Successful,High,Automated (SIEM/IDS),74.2,105.2,,2710.0,Resolved,2025-12-30
+500475,1257,7,2025-12-22,Business Email Compromise,December,2,Weak or Stolen Credentials,Blocked,Medium,,2.0,23.1,0.0,0.0,Resolved,2025-12-23
+500476,1450,1,2025-12-23,Phishing,December,21,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),0.6,,0.0,0.0,Ongoing,
+500477,1485,4,2025-12-23,DDoS,December,21,Unknown,Partially Successful,High,Automated (SIEM/IDS),42.0,70.8,0.0,4560.0,Contained,2025-12-27
+500478,1090,1,2025-12-23,Phishing,December,29,Human Error / Social Engineering,Blocked,Medium,Automated (SIEM/IDS),1.1,,0.0,0.0,Ongoing,
+500479,9007,4,2025-12-23,DDoS,December,21,Unknown,Partially Successful,High,Automated (SIEM/IDS),42.0,70.8,0.0,4560.0,Contained,2025-12-27
+500480,1238,11,2025-12-24,Cryptojacking,December,1,Unknown,Successful,High,Third-Party / Customer Report,11.7,,0.0,7670.0,Ongoing,
+500481,1444,1,2025-12-25,Phishing,December,53,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),1.6,,0.0,0.0,Ongoing,
+500482,1376,1,2025-12-25,Phishing,December,37,Human Error / Social Engineering,Successful,Critical,Automated (SIEM/IDS),,291.0,89.0,13820.0,Contained,2026-01-15
+500483,1451,10,2025-12-26,Supply Chain Attack,December,1,Unpatched Software,Partially Successful,Low,Automated (SIEM/IDS),8.6,12.4,5441.0,248520.0,Contained,2025-12-27
+500484,1451,10,2025-12-26,Supply Chain Attack,December,1,Unpatched Software,Partially Successful,Low,Automated (SIEM/IDS),8.6,12.4,5441.0,,Contained,2025-12-27
+500485,1314,5,2025-12-27,Credential Stuffing / Brute Force,December,45,Weak or Stolen Credentials,Blocked,Low,Automated (SIEM/IDS),8.1,30.6,0.0,0.0,Contained,2025-12-29
+500486,1094,12,2025-12-27,Man-in-the-Middle,December,1,Malicious Insider,Successful,High,Third-Party / Customer Report,41.0,58.6,349.0,88030.0,Resolved,2025-12-31
+500487,1398,8,2025-12-28,Insider Misuse,December,2,Malicious Insider,Successful,Medium,,25.5,59.2,26080.0,108970.0,Resolved,2026-01-01
+500488,1377,5,2025-12-28,Credential Stuffing / Brute Force,December,93,Third-Party / Supply Chain,Partially Successful,Low,Automated (SIEM/IDS),297.9,301.9,232.0,7410.0,Resolved,2026-01-22
+500489,1073,3,2025-12-28,Ransomware,December,1,Weak or Stolen Credentials,Successful,Medium,Automated (SIEM/IDS),27.0,57.1,6552.0,254770.0,Contained,2026-01-01
+500490,1355,7,2025-12-28,Business Email Compromise,December,12,Third-Party / Supply Chain,Partially Successful,Medium,Third-Party / Customer Report,573.8,635.5,10.0,17840.0,Contained,2026-02-16
+500491,1288,7,2025-12-29,Business Email Compromise,December,10,Weak or Stolen Credentials,Successful,Medium,,53.5,60.7,11.0,91990.0,Contained,2026-01-03
+500492,1108,3,2025-12-29,Ransomware,December,1,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),2.8,14.3,0.0,0.0,Resolved,2025-12-30
+500493,1404,1,2025-12-29,Phishing,December,81,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,21.2,85.1,160.0,6480.0,Resolved,2026-01-02
+500494,1291,7,2025-12-30,BUSINESS EMAIL COMPROMISE,December,4,Unknown,Successful,Critical,Third-Party / Customer Report,155.8,192.8,,834260.0,Contained,2026-01-14
+500495,1225,5,2025-12-30,Credential Stuffing / Brute Force,December,125,Weak or Stolen Credentials,Partially Successful,Medium,Internal Staff Report,,33.9,791.0,3620.0,Resolved,2026-01-01
+500496,1322,11,2025-12-30,Cryptojacking,December,4,Unpatched Software,Blocked,Low,Automated (SIEM/IDS),0.3,8.7,0.0,0.0,Resolved,2025-12-31
+500497,1100,4,2025-12-31,DDoS,December,14,Misconfiguration,Blocked,Medium,Automated (SIEM/IDS),1.7,26.8,0.0,0.0,Contained,2026-01-02
+500498,1208,6,2025-12-31,SQL Injection,December,12,Misconfiguration,Blocked,Low,Automated (SIEM/IDS),0.0,10.0,0.0,0.0,Contained,2026-01-01
+500499,1238,1,2025-12-31,Phishing,December,8,Human Error / Social Engineering,Successful,High,Third-Party / Customer Report,155.7,,1556.0,16400.0,Ongoing,
+500500,1469,2,2025-12-31,Malware,December,10,Unpatched Software,Successful,High,Internal Staff Report,11.3,35.9,205.0,,Contained,2026-01-02
